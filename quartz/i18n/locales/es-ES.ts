@@ -73,7 +73,7 @@ export default {
     folderContent: {
       folder: "Carpeta",
       itemsUnderFolder: ({ count }) =>
-        count === 1 ? "1 artículo en esta carpeta." : `${count} artículos en esta carpeta.`,
+        count === 1 ? "1 registro en esta sección." : `${count} registros en esta sección.`,
     },
     tagContent: {
       tag: "Etiqueta",
