@@ -27,7 +27,7 @@ tags:
 
 Miscelánea gráfica y editorial con sede en Cali, vinculada a Pasaporte Gráfico.
 
-- **Instagram:** @casamagenta.mge
+- **Instagram:** [@casamagenta.mge](https://instagram.com/casamagenta.mge)
 
 ## Conexiones en el ecosistema
 

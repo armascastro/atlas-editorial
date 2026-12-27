@@ -28,7 +28,7 @@ tags:
 Editorial independiente de literatura infantil y juvenil en formato pequeño/de bolsillo liderada por Amalia Satizábal.
 
 - **Sitio web:** https://amalitabook.com/
-- **Instagram:** @ama_lita_book
+- **Instagram:** [@ama_lita_book](https://instagram.com/ama_lita_book)
 
 ## Conexiones en el ecosistema
 

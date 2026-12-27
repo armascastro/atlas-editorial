@@ -27,7 +27,7 @@ tags:
 
 Proyecto fanzinero de gráfica ambulante y autoedición con sede en Cali.
 
-- **Instagram:** @lachazaderosa
+- **Instagram:** [@lachazaderosa](https://instagram.com/lachazaderosa)
 
 ## Conexiones en el ecosistema
 

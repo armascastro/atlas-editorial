@@ -28,7 +28,7 @@ tags:
 Casa editorial, espacio de formación en ilustración y sala de exposiciones en Bogotá.
 
 - **Sitio web:** https://casatinta.com/
-- **Instagram:** @casatinta.bogota
+- **Instagram:** [@casatinta.bogota](https://instagram.com/casatinta.bogota)
 
 ## Conexiones en el ecosistema
 

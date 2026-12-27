@@ -24,7 +24,7 @@ tags:
 
 Editorial independiente participante en Papel Caliente 2025 y 2026.
 
-- **Instagram:** @lacolmena.vuela
+- **Instagram:** [@lacolmena.vuela](https://instagram.com/lacolmena.vuela)
 
 ## Conexiones en el ecosistema
 

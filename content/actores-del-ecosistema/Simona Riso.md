@@ -27,7 +27,7 @@ tags:
 
 Taller de risografía y proyecto gráfico independiente con sede en Cali.
 
-- **Instagram:** @simona_riso_
+- **Instagram:** [@simona_riso_](https://instagram.com/simona_riso_)
 
 ## Conexiones en el ecosistema
 

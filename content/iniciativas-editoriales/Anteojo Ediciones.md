@@ -28,7 +28,7 @@ tags:
 Editorial independiente con sede en Bogotá, especializada en libros ilustrados guiados por los principios del diseño universal.
 
 - **Sitio web:** https://anteojosediciones.com/
-- **Instagram:** @anteojosediciones
+- **Instagram:** [@anteojosediciones](https://instagram.com/anteojosediciones)
 
 ## Conexiones en el ecosistema
 

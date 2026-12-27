@@ -28,7 +28,7 @@ tags:
 Organización cultural bogotana (localidad de Bosa) dedicada a la promoción de lectura y proyectos editoriales comunitarios.
 
 - **Sitio web:** https://editorialmaktaba.com/
-- **Instagram:** @maktabafundacioncultural
+- **Instagram:** [@maktabafundacioncultural](https://instagram.com/maktabafundacioncultural)
 
 ## Conexiones en el ecosistema
 

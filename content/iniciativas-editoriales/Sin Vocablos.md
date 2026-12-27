@@ -24,7 +24,7 @@ tags:
 
 Editorial independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @sinvocablos
+- **Instagram:** [@sinvocablos](https://instagram.com/sinvocablos)
 
 ## Conexiones en el ecosistema
 

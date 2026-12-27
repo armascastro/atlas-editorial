@@ -24,7 +24,7 @@ tags:
 
 Taller gráfico independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @impresionesparrafo
+- **Instagram:** [@impresionesparrafo](https://instagram.com/impresionesparrafo)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Artista e ilustradora vinculada a la escena gráfica independiente de Bogotá.
 
-- **Instagram:** @la_mar_garcia
+- **Instagram:** [@la_mar_garcia](https://instagram.com/la_mar_garcia)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Colectivo editorial comunitario de la localidad de Usme (sur de Bogotá) nacido en 2018 alrededor de la palabra y la transformación territorial.
 
 - **Sitio web:** https://colectivolapedrada.wixsite.com/oficial
-- **Instagram:** @colectivolapedrada
+- **Instagram:** [@colectivolapedrada](https://instagram.com/colectivolapedrada)
 
 ## Conexiones en el ecosistema
 

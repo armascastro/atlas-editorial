@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @silvanaperdomo
+- **Instagram:** [@silvanaperdomo](https://instagram.com/silvanaperdomo)
 
 ## Conexiones en el ecosistema
 

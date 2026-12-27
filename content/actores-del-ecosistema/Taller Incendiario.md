@@ -27,7 +27,7 @@ tags:
 
 Taller de serigrafía y producción gráfica independiente con sede en Cali.
 
-- **Instagram:** @taller_incendiario
+- **Instagram:** [@taller_incendiario](https://instagram.com/taller_incendiario)
 
 ## Conexiones en el ecosistema
 

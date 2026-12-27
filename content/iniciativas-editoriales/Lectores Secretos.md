@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente bogotana dirigida desde 2015 por Chano Castaño, dedicada a la publicación de autoras y autores colombianos contemporáneos.
 
-- **Instagram:** @lectoresecretos
+- **Instagram:** [@lectoresecretos](https://instagram.com/lectoresecretos)
 
 ## Conexiones en el ecosistema
 

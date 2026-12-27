@@ -28,7 +28,7 @@ tags:
 Editorial independiente enfocada en narraciones visuales sobre territorios, cartografías ilustradas, libros de artista y risografía.
 
 - **Sitio web:** https://www.nomada-ediciones.com/shop/
-- **Instagram:** @nomada.ediciones
+- **Instagram:** [@nomada.ediciones](https://instagram.com/nomada.ediciones)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Proyecto de archivo, investigación y difusión alrededor del histórico taller de gráfica popular fundado en 1952 por Antonio Molinari en Cali.
 
 - **Sitio web:** https://graficasmolinari.com/
-- **Instagram:** @graficasmolinari
+- **Instagram:** [@graficasmolinari](https://instagram.com/graficasmolinari)
 
 ## Conexiones en el ecosistema
 

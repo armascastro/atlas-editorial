@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @nai______nai
+- **Instagram:** [@nai______nai](https://instagram.com/nai______nai)
 
 ## Conexiones en el ecosistema
 

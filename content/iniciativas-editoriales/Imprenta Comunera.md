@@ -25,7 +25,7 @@ tags:
 Proyecto editorial alternativo y taller gráfico enfocado en procesos comunitarios, memoria y narrativas territoriales.
 
 - **Sitio web:** https://www.artbo.co/semanaartbo/Libro-de-artista/Imprenta-Comunera
-- **Instagram:** @imprentacomunera
+- **Instagram:** [@imprentacomunera](https://instagram.com/imprentacomunera)
 
 ## Conexiones en el ecosistema
 

@@ -25,7 +25,7 @@ tags:
 
 Proyecto gráfico / de autoedición invitado desde Perú.
 
-- **Instagram:** @holydrako
+- **Instagram:** [@holydrako](https://instagram.com/holydrako)
 
 ## Conexiones en el ecosistema
 

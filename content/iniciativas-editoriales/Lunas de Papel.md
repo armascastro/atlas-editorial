@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial y de collage análogo con sede en Cali, vinculado al circuito Pasaporte Gráfico.
 
-- **Instagram:** @lunasdepapel
+- **Instagram:** [@lunasdepapel](https://instagram.com/lunasdepapel)
 
 ## Conexiones en el ecosistema
 

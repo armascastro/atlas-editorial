@@ -24,7 +24,7 @@ tags:
 
 Proyecto de ilustración y gráfica independiente.
 
-- **Instagram:** @ded.ilust
+- **Instagram:** [@ded.ilust](https://instagram.com/ded.ilust)
 
 ## Conexiones en el ecosistema
 

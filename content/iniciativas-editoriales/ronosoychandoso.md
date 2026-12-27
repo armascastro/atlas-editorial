@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @ronosoychandoso
+- **Instagram:** [@ronosoychandoso](https://instagram.com/ronosoychandoso)
 
 ## Conexiones en el ecosistema
 

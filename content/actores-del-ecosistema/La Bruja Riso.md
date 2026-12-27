@@ -28,7 +28,7 @@ tags:
 Taller de risografía, tienda, espacio expositivo y proyecto editorial nacido en Medellín en 2019, especializado en libros de artista, ilustración e historieta.
 
 - **Sitio web:** https://www.labrujariso.com/
-- **Instagram:** @labrujariso
+- **Instagram:** [@labrujariso](https://instagram.com/labrujariso)
 
 ## Conexiones en el ecosistema
 

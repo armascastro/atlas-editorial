@@ -27,7 +27,7 @@ tags:
 
 Revista independiente de periodicidad temática con sede en Bogotá.
 
-- **Instagram:** @revistamatera
+- **Instagram:** [@revistamatera](https://instagram.com/revistamatera)
 
 ## Conexiones en el ecosistema
 

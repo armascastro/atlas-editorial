@@ -25,7 +25,7 @@ tags:
 Taller de experimentación gráfica y editorial nacido en 2022, centrado en diseño editorial, caligrafía y talleres.
 
 - **Sitio web:** https://eneediciones.com/
-- **Instagram:** @ene.ediciones
+- **Instagram:** [@ene.ediciones](https://instagram.com/ene.ediciones)
 
 ## Conexiones en el ecosistema
 

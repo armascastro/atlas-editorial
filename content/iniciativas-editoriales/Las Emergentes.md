@@ -28,7 +28,7 @@ tags:
 Colectivo editorial y fanzinero enfocado en autoedición, publicaciones digitales e impresas y proyectos emergentes.
 
 - **Sitio web:** https://lasemergentes.com/
-- **Instagram:** @las_emergentes
+- **Instagram:** [@las_emergentes](https://instagram.com/las_emergentes)
 
 ## Conexiones en el ecosistema
 

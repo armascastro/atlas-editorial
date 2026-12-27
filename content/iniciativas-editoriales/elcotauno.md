@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @elcotauno
+- **Instagram:** [@elcotauno](https://instagram.com/elcotauno)
 
 ## Conexiones en el ecosistema
 

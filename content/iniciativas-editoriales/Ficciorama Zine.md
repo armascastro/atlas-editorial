@@ -28,7 +28,7 @@ tags:
 Fanzine y proyecto editorial independiente liderado por Boris Greiff, enfocado en cómic y narrativa gráfica underground.
 
 - **Sitio web:** https://issuu.com/ficciorama
-- **Instagram:** @ficciorama_zine
+- **Instagram:** [@ficciorama_zine](https://instagram.com/ficciorama_zine)
 
 ## Conexiones en el ecosistema
 

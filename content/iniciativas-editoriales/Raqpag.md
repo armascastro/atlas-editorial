@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @raqpag
+- **Instagram:** [@raqpag](https://instagram.com/raqpag)
 
 ## Conexiones en el ecosistema
 

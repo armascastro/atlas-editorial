@@ -27,7 +27,7 @@ tags:
 
 Escuela editorial y publicación periódica (Revista Ex~Libris) participante en las Zonas de Arte y Emprendimiento (ZAE) de Bogotá y Papel Caliente.
 
-- **Instagram:** @revistaexlibris
+- **Instagram:** [@revistaexlibris](https://instagram.com/revistaexlibris)
 
 ## Conexiones en el ecosistema
 

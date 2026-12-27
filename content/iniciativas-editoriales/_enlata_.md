@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @_enlata_
+- **Instagram:** [@_enlata_](https://instagram.com/_enlata_)
 
 ## Conexiones en el ecosistema
 

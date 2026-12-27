@@ -27,7 +27,7 @@ tags:
 
 Proyecto artístico y de autoedición (Bimbóxido de Carbono) vinculado a convocatorias culturales distritales en Bogotá.
 
-- **Instagram:** @bimboxido.jpg
+- **Instagram:** [@bimboxido.jpg](https://instagram.com/bimboxido.jpg)
 
 ## Conexiones en el ecosistema
 

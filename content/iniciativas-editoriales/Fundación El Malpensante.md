@@ -28,7 +28,7 @@ tags:
 Fundación cultural bogotana vinculada a la revista El Malpensante, dedicada a la circulación de periodismo narrativo, ensayo y literatura.
 
 - **Sitio web:** https://elmalpensante.com
-- **Instagram:** @revistaelmalpensante
+- **Instagram:** [@revistaelmalpensante](https://instagram.com/revistaelmalpensante)
 
 ## Conexiones en el ecosistema
 

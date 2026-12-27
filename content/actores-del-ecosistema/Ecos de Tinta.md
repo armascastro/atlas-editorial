@@ -27,7 +27,7 @@ tags:
 
 Proyecto literario y librería-café independiente vinculada al circuito editorial de Bogotá y Soacha.
 
-- **Instagram:** @ecosdetinta
+- **Instagram:** [@ecosdetinta](https://instagram.com/ecosdetinta)
 
 ## Conexiones en el ecosistema
 

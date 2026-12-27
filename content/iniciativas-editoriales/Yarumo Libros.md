@@ -28,7 +28,7 @@ tags:
 Editorial independiente colombiana dedicada a la publicación de narrativa contemporánea.
 
 - **Sitio web:** https://www.yarumolibros.com
-- **Instagram:** @yarumolibros
+- **Instagram:** [@yarumolibros](https://instagram.com/yarumolibros)
 
 ## Conexiones en el ecosistema
 

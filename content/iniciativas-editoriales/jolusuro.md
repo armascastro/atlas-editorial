@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @jolusuro
+- **Instagram:** [@jolusuro](https://instagram.com/jolusuro)
 
 ## Conexiones en el ecosistema
 

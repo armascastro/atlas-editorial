@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial y colectivo gráfico con sede en Cali, vinculado a Casa Taller Féminas.
 
-- **Instagram:** @feminasilustradas
+- **Instagram:** [@feminasilustradas](https://instagram.com/feminasilustradas)
 
 ## Conexiones en el ecosistema
 

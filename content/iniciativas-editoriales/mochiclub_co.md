@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @mochiclub_co
+- **Instagram:** [@mochiclub_co](https://instagram.com/mochiclub_co)
 
 ## Conexiones en el ecosistema
 

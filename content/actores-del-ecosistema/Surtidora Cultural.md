@@ -27,7 +27,7 @@ tags:
 
 Distribuidora y proyecto cultural con sede en Bogotá enfocado en la circulación de editoriales independientes y talento local.
 
-- **Instagram:** @surtidoracultural
+- **Instagram:** [@surtidoracultural](https://instagram.com/surtidoracultural)
 
 ## Conexiones en el ecosistema
 

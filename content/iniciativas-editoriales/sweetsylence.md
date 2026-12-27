@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @sweetsylence
+- **Instagram:** [@sweetsylence](https://instagram.com/sweetsylence)
 
 ## Conexiones en el ecosistema
 

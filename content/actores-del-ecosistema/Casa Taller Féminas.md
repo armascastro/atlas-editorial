@@ -27,7 +27,7 @@ tags:
 
 Casa taller gráfica e independiente en Cali vinculada al proyecto editorial Féminas Ilustradas.
 
-- **Instagram:** @casatallerfeminas
+- **Instagram:** [@casatallerfeminas](https://instagram.com/casatallerfeminas)
 
 ## Conexiones en el ecosistema
 

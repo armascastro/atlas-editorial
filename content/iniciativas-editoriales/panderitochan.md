@@ -27,7 +27,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente de Armenia.
 
-- **Instagram:** @panderitochan
+- **Instagram:** [@panderitochan](https://instagram.com/panderitochan)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Ilustradora y artista independiente colombiana vinculada al circuito editorial y de autoedición.
 
-- **Instagram:** @andreazunigadelgado
+- **Instagram:** [@andreazunigadelgado](https://instagram.com/andreazunigadelgado)
 
 ## Conexiones en el ecosistema
 

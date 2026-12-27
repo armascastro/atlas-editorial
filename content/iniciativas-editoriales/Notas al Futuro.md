@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial independiente con sede en Bogotá participante en ARTBO Encuentro Editorial 2026.
 
-- **Instagram:** @notasalfuturo
+- **Instagram:** [@notasalfuturo](https://instagram.com/notasalfuturo)
 
 ## Conexiones en el ecosistema
 

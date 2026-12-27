@@ -24,7 +24,7 @@ tags:
 
 Proyecto personal (Cuadernícola Fanzinera) dedicado a crear objetos que mezclan papel, bordado y collage.
 
-- **Instagram:** @cuadernicola
+- **Instagram:** [@cuadernicola](https://instagram.com/cuadernicola)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Natalia Leal, ilustradora y autora de cómic con trayectoria editorial internacional.
 
 - **Sitio web:** https://nlealn.com/sobre-mi/
-- **Instagram:** @nlealn
+- **Instagram:** [@nlealn](https://instagram.com/nlealn)
 
 ## Conexiones en el ecosistema
 

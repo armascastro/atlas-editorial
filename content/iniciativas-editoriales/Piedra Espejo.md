@@ -24,7 +24,7 @@ tags:
 
 Editorial independiente participante en Papel Caliente 2025.
 
-- **Instagram:** @piedraespejo_
+- **Instagram:** [@piedraespejo_](https://instagram.com/piedraespejo_)
 
 ## Conexiones en el ecosistema
 

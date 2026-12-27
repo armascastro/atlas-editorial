@@ -28,7 +28,7 @@ tags:
 Editorial bogotana de poesía, narrativa, libro-objeto y gráfica enfocada en relaciones entre imagen y texto, archivos olvidados y voces disidentes.
 
 - **Sitio web:** [link removed]
-- **Instagram:** @lajaulapublicaciones
+- **Instagram:** [@lajaulapublicaciones](https://instagram.com/lajaulapublicaciones)
 
 ## Conexiones en el ecosistema
 

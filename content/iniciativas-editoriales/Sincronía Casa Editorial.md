@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente bogotana cuyo catálogo reúne poesía y títulos vinculados a conversaciones culturales, literarias y estéticas contemporáneas.
 
-- **Instagram:** @sincroniacasaeditorial
+- **Instagram:** [@sincroniacasaeditorial](https://instagram.com/sincroniacasaeditorial)
 
 ## Conexiones en el ecosistema
 

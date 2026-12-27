@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana dirigida por Cristian Camilo Bolívar, enfocada en literatura fantástica, ciencia ficción, espiritualidad y esoterismo.
 
 - **Sitio web:** https://mentesocultasybardas.com/
-- **Instagram:** @mentesocultas.art
+- **Instagram:** [@mentesocultas.art](https://instagram.com/mentesocultas.art)
 
 ## Conexiones en el ecosistema
 

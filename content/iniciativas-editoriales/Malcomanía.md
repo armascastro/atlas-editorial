@@ -24,7 +24,7 @@ tags:
 
 Artista y proyecto de autoedición participante en Papel Caliente 2025 y 2026.
 
-- **Instagram:** @malcomania_
+- **Instagram:** [@malcomania_](https://instagram.com/malcomania_)
 
 ## Conexiones en el ecosistema
 

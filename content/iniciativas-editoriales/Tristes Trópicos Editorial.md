@@ -28,7 +28,7 @@ tags:
 Editorial independiente con sede en Bogotá dedicada a la publicación de poesía, narrativa, literatura infantil ilustrada y ensayo.
 
 - **Sitio web:** https://www.tristestropicos.com/
-- **Instagram:** @tristestropicosed
+- **Instagram:** [@tristestropicosed](https://instagram.com/tristestropicosed)
 
 ## Conexiones en el ecosistema
 

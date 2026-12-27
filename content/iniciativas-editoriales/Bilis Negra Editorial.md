@@ -28,7 +28,7 @@ tags:
 Proyecto editorial bogotano nacido en 2019 a partir del interés entre la relación imagen-palabra.
 
 - **Sitio web:** [link removed]
-- **Instagram:** @bilis.negra.editorial
+- **Instagram:** [@bilis.negra.editorial](https://instagram.com/bilis.negra.editorial)
 
 ## Conexiones en el ecosistema
 

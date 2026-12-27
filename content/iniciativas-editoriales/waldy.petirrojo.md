@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @waldy.petirrojo
+- **Instagram:** [@waldy.petirrojo](https://instagram.com/waldy.petirrojo)
 
 ## Conexiones en el ecosistema
 

@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @polvoindigo
+- **Instagram:** [@polvoindigo](https://instagram.com/polvoindigo)
 
 ## Conexiones en el ecosistema
 

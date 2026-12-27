@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana fundada en 2007, referente en narrativa latinoamericana contemporánea, crónica y novela gráfica.
 
 - **Sitio web:** https://www.lagunalibros.com
-- **Instagram:** @lagunalibros
+- **Instagram:** [@lagunalibros](https://instagram.com/lagunalibros)
 
 ## Conexiones en el ecosistema
 

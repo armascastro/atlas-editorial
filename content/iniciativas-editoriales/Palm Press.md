@@ -28,7 +28,7 @@ tags:
 Editorial independiente fundada en 2019 por Ana María Lozano, dedicada a narrativas visuales y libros sin barrera de idioma con autores internacionales.
 
 - **Sitio web:** https://palmpressandfriends.com
-- **Instagram:** @palmpress_
+- **Instagram:** [@palmpress_](https://instagram.com/palmpress_)
 
 ## Conexiones en el ecosistema
 

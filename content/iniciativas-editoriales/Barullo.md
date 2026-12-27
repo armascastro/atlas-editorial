@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente participante en Papel Caliente 2025.
 
-- **Instagram:** @c.barullo
+- **Instagram:** [@c.barullo](https://instagram.com/c.barullo)
 
 ## Conexiones en el ecosistema
 

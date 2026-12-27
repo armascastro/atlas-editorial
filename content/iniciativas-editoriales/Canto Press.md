@@ -28,7 +28,7 @@ tags:
 Proyecto editorial enfocado en encuadernación artesanal (libretas, bitácoras) y libros de artista de media y alta gama.
 
 - **Sitio web:** https://cantopress.art/
-- **Instagram:** @canto_press
+- **Instagram:** [@canto_press](https://instagram.com/canto_press)
 
 ## Conexiones en el ecosistema
 

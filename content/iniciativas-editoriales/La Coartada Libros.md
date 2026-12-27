@@ -24,7 +24,7 @@ tags:
 
 Iniciativa editorial o de circulación de libros (pendiente de verificar ciudad y catálogo).
 
-- **Instagram:** @lacoartada.libros
+- **Instagram:** [@lacoartada.libros](https://instagram.com/lacoartada.libros)
 
 ## Conexiones en el ecosistema
 

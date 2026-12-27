@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente bogotana enfocada en crónica, poesía y narrativa contemporánea.
 
-- **Instagram:** @corazondeloboeditores
+- **Instagram:** [@corazondeloboeditores](https://instagram.com/corazondeloboeditores)
 
 ## Conexiones en el ecosistema
 

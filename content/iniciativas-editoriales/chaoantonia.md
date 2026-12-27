@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @chaoantonia
+- **Instagram:** [@chaoantonia](https://instagram.com/chaoantonia)
 
 ## Conexiones en el ecosistema
 

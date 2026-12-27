@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial, imprenta y espacio expositivo en Bogotá enfocado en proyectos visuales, literatura e ilustración contemporánea.
 
-- **Instagram:** @proyectorelampago
+- **Instagram:** [@proyectorelampago](https://instagram.com/proyectorelampago)
 
 ## Conexiones en el ecosistema
 

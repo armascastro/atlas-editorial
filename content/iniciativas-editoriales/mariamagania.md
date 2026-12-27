@@ -25,7 +25,7 @@ tags:
 
 Proyecto gráfico / de autoedición invitado desde México.
 
-- **Instagram:** @mariamagania
+- **Instagram:** [@mariamagania](https://instagram.com/mariamagania)
 
 ## Conexiones en el ecosistema
 

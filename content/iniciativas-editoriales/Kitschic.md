@@ -28,7 +28,7 @@ tags:
 Editorial (Kitschic Ediciones) fundada en 2009 que publica a artistas y autores latinoamericanos y europeos vinculados al arte contemporáneo.
 
 - **Sitio web:** https://kitschic.net/
-- **Instagram:** @kitschic
+- **Instagram:** [@kitschic](https://instagram.com/kitschic)
 
 ## Conexiones en el ecosistema
 

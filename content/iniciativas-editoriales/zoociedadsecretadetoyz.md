@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica, ilustración y autoedición independiente.
 
-- **Instagram:** @zoociedadsecretadetoyz
+- **Instagram:** [@zoociedadsecretadetoyz](https://instagram.com/zoociedadsecretadetoyz)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @prxbando
+- **Instagram:** [@prxbando](https://instagram.com/prxbando)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Techo Roto Arte Impreso, proyecto editorial independiente dirigido por Juliana Ocampo que autopublica libros de artista y fanzines.
 
 - **Sitio web:** https://www.artbo.co/semanaartbo/Libro-de-artista/Techo-Roto
-- **Instagram:** @techo.roto
+- **Instagram:** [@techo.roto](https://instagram.com/techo.roto)
 
 ## Conexiones en el ecosistema
 

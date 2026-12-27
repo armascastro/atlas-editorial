@@ -27,7 +27,7 @@ tags:
 
 Colectivo de investigación, producción editorial y curatorial conformado por Arturo Salazar y José Ruiz, enfocado en archivos y fotolibros latinoamericanos.
 
-- **Instagram:** @ediciones.replica
+- **Instagram:** [@ediciones.replica](https://instagram.com/ediciones.replica)
 
 ## Conexiones en el ecosistema
 

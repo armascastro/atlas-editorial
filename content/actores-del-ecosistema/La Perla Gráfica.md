@@ -27,7 +27,7 @@ tags:
 
 Taller y espacio gráfico independiente con sede en Bogotá (calle 61A #17-26).
 
-- **Instagram:** @laperlagrafica
+- **Instagram:** [@laperlagrafica](https://instagram.com/laperlagrafica)
 
 ## Conexiones en el ecosistema
 

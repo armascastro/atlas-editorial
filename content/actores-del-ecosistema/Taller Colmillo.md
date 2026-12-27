@@ -27,7 +27,7 @@ tags:
 
 Taller de risografía y gráfica en Bogotá. Gestor del Festival Meteorito.
 
-- **Instagram:** @tallercolmillo
+- **Instagram:** [@tallercolmillo](https://instagram.com/tallercolmillo)
 
 ## Conexiones en el ecosistema
 

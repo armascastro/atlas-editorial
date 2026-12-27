@@ -27,7 +27,7 @@ tags:
 
 Aka La Bandita Riso
 
-- **Instagram:** @libreria.savia
+- **Instagram:** [@libreria.savia](https://instagram.com/libreria.savia)
 
 ## Conexiones en el ecosistema
 

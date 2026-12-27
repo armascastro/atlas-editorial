@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana fundada en 2017, especializada en cómic, narrativa gráfica y antologías de terror.
 
 - **Sitio web:** https://www.comiccolombiano.com/comic/3813133-entre-las-sombras/
-- **Instagram:** @entrelassombrascomic
+- **Instagram:** [@entrelassombrascomic](https://instagram.com/entrelassombrascomic)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Editorial colombiana enfocada en ciencia, ficción, América Latina y sus intersecciones.
 
-- **Instagram:** @analemaeditorial
+- **Instagram:** [@analemaeditorial](https://instagram.com/analemaeditorial)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Centro cultural independiente en Bogotá (Cra. 17 #36-32) que alberga el espacio de autopublicación y editoriales independientes Papel Caliente.
 
-- **Instagram:** @casafuego___
+- **Instagram:** [@casafuego___](https://instagram.com/casafuego___)
 
 ---
 

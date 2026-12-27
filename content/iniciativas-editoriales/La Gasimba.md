@@ -27,7 +27,7 @@ tags:
 
 Colectivo gráfico fundado en 2019 que edita y distribuye autopublicación, estudia gráfica popular e identidad criolla y organiza la feria La Revueltería.
 
-- **Instagram:** @la.gasimba
+- **Instagram:** [@la.gasimba](https://instagram.com/la.gasimba)
 
 ## Conexiones en el ecosistema
 

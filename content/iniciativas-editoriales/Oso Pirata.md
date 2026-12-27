@@ -27,7 +27,7 @@ tags:
 
 Editorial gráfica y colectivo fanzinero participante en Sábado de Fanzine (Biblioteca Nacional), Revuelta Gráfica FCE y Papel Caliente.
 
-- **Instagram:** @oso_pirata
+- **Instagram:** [@oso_pirata](https://instagram.com/oso_pirata)
 
 ## Conexiones en el ecosistema
 

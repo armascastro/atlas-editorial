@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @hagamos.algo.mal
+- **Instagram:** [@hagamos.algo.mal](https://instagram.com/hagamos.algo.mal)
 
 ## Conexiones en el ecosistema
 

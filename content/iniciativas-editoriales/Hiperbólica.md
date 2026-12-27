@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente participante en Papel Caliente 2025.
 
-- **Instagram:** @hiiperbolica
+- **Instagram:** [@hiiperbolica](https://instagram.com/hiiperbolica)
 
 ## Conexiones en el ecosistema
 

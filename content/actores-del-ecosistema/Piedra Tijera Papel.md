@@ -28,7 +28,7 @@ tags:
 Proyecto de investigación y edición sobre la historia del diseño gráfico en Colombia, recuperando y reeditando archivos olvidados.
 
 - **Sitio web:** http://piedratijerapapel.com/
-- **Instagram:** @piedra.tijera.papel
+- **Instagram:** [@piedra.tijera.papel](https://instagram.com/piedra.tijera.papel)
 
 ## Conexiones en el ecosistema
 

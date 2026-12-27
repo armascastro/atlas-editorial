@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana especializada en libros ilustrados, libro álbum y literatura para la infancia.
 
 - **Sitio web:** https://www.cataplumlibros.com
-- **Instagram:** @cataplum_libros
+- **Instagram:** [@cataplum_libros](https://instagram.com/cataplum_libros)
 
 ## Conexiones en el ecosistema
 

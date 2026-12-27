@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente de cómic y humor gráfico bogotana con amplia participación en ferias como FILBo, SOFA, FICCO y La Vuelta.
 
-- **Instagram:** @inserte.nombre.aqui.comics
+- **Instagram:** [@inserte.nombre.aqui.comics](https://instagram.com/inserte.nombre.aqui.comics)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Espacio cultural, tienda de gráfica popular colombiana, serigrafía, fanzines y editorial independiente en el barrio San Antonio (Cali).
 
-- **Instagram:** @sonidopopularco
+- **Instagram:** [@sonidopopularco](https://instagram.com/sonidopopularco)
 
 ## Conexiones en el ecosistema
 

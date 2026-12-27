@@ -25,7 +25,7 @@ tags:
 Andrea Ocampo, ilustradora editorial y artista independiente.
 
 - **Sitio web:** https://www.behance.net/ancrioca
-- **Instagram:** @ancrioca
+- **Instagram:** [@ancrioca](https://instagram.com/ancrioca)
 
 ## Conexiones en el ecosistema
 

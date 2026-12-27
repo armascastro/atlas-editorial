@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente colombiana dedicada principalmente a la poesía contemporánea.
 
-- **Instagram:** @editorialmatapaliada
+- **Instagram:** [@editorialmatapaliada](https://instagram.com/editorialmatapaliada)
 
 ## Conexiones en el ecosistema
 

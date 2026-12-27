@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @desventurada__
+- **Instagram:** [@desventurada__](https://instagram.com/desventurada__)
 
 ## Conexiones en el ecosistema
 

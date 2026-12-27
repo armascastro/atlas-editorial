@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @nancypzapata
+- **Instagram:** [@nancypzapata](https://instagram.com/nancypzapata)
 
 ## Conexiones en el ecosistema
 

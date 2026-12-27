@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @vaal_ntina
+- **Instagram:** [@vaal_ntina](https://instagram.com/vaal_ntina)
 
 ## Conexiones en el ecosistema
 

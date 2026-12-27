@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana especializada en ciencia ficción, terror, literatura extraña (weird) y ficción especulativa.
 
 - **Sitio web:** https://edicionesvestigio.com/
-- **Instagram:** @edicionesvestigio
+- **Instagram:** [@edicionesvestigio](https://instagram.com/edicionesvestigio)
 
 ## Conexiones en el ecosistema
 

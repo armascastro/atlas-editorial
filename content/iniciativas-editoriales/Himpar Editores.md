@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana enfocada en literatura colombiana y latinoamericana diversa y divergente (poesía y narrativa).
 
 - **Sitio web:** https://www.himpareditores.net/
-- **Instagram:** @himpareditores
+- **Instagram:** [@himpareditores](https://instagram.com/himpareditores)
 
 ## Conexiones en el ecosistema
 

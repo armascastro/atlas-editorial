@@ -25,7 +25,7 @@ tags:
 
 Invitado internacional (México/Perú) en circuito de feria gráfica y fanzines.
 
-- **Instagram:** @ourbleedingstories
+- **Instagram:** [@ourbleedingstories](https://instagram.com/ourbleedingstories)
 
 ## Conexiones en el ecosistema
 

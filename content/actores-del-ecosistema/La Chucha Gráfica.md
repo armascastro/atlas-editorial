@@ -27,7 +27,7 @@ tags:
 
 Proyecto de gráfica, club de collage y fanzines en Cali, vinculado a circuitos como Sonido Popular y Cali Lee.
 
-- **Instagram:** @lachuchagrafica
+- **Instagram:** [@lachuchagrafica](https://instagram.com/lachuchagrafica)
 
 ## Conexiones en el ecosistema
 

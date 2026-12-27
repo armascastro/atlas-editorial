@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @edilio.de.amor
+- **Instagram:** [@edilio.de.amor](https://instagram.com/edilio.de.amor)
 
 ## Conexiones en el ecosistema
 

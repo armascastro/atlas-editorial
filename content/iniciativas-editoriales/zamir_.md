@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @zamir_
+- **Instagram:** [@zamir_](https://instagram.com/zamir_)
 
 ## Conexiones en el ecosistema
 

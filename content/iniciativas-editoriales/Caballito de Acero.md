@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana especializada en literatura, crónica y archivo fotográfico alrededor del deporte (ciclismo, fútbol, boxeo, ajedrez).
 
 - **Sitio web:** https://www.caballitodeacero.com
-- **Instagram:** @caballitoeditor
+- **Instagram:** [@caballitoeditor](https://instagram.com/caballitoeditor)
 
 ## Conexiones en el ecosistema
 

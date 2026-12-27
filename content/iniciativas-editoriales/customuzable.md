@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @customuzable
+- **Instagram:** [@customuzable](https://instagram.com/customuzable)
 
 ## Conexiones en el ecosistema
 

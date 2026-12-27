@@ -27,7 +27,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @trebolitodetreshojas
+- **Instagram:** [@trebolitodetreshojas](https://instagram.com/trebolitodetreshojas)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Artista y proyecto de autoedición participante en Papel Caliente 2025.
 
-- **Instagram:** @h_butades
+- **Instagram:** [@h_butades](https://instagram.com/h_butades)
 
 ## Conexiones en el ecosistema
 

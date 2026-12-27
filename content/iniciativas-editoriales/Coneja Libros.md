@@ -28,7 +28,7 @@ tags:
 Editorial independiente (Coneja, Libros Ilustrados) nacida en Cali, especializada en literatura infantil y libros ilustrados.
 
 - **Sitio web:** https://www.conejalibrosilustrados.com/
-- **Instagram:** @conejalibros
+- **Instagram:** [@conejalibros](https://instagram.com/conejalibros)
 
 ## Conexiones en el ecosistema
 

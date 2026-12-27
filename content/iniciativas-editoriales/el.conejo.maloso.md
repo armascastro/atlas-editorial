@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @el.conejo.maloso
+- **Instagram:** [@el.conejo.maloso](https://instagram.com/el.conejo.maloso)
 
 ## Conexiones en el ecosistema
 

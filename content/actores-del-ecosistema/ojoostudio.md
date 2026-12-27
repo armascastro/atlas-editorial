@@ -27,7 +27,7 @@ tags:
 
 Taller y estudio gráfico participante en Papel Caliente 2025.
 
-- **Instagram:** @ojoostudio
+- **Instagram:** [@ojoostudio](https://instagram.com/ojoostudio)
 
 ## Conexiones en el ecosistema
 

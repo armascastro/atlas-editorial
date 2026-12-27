@@ -28,7 +28,7 @@ tags:
 Editorial y distribuidora bogotana con más de 20 años de trayectoria, especializada en libros ilustrados y literatura infantil y juvenil.
 
 - **Sitio web:** https://babellibros.com.co/
-- **Instagram:** @babel_libros
+- **Instagram:** [@babel_libros](https://instagram.com/babel_libros)
 
 ## Conexiones en el ecosistema
 

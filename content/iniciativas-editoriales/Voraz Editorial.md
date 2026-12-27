@@ -28,7 +28,7 @@ tags:
 Editorial independiente dedicada a la poesía, el ensayo y formatos híbridos («libros salvajes»).
 
 - **Sitio web:** https://vorazeditorial.com/
-- **Instagram:** @vorazeditorial
+- **Instagram:** [@vorazeditorial](https://instagram.com/vorazeditorial)
 
 ## Conexiones en el ecosistema
 

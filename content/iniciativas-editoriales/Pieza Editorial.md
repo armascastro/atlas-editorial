@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente con sede en Bogotá participante en Papel Caliente 2026 y La Vuelta 2026.
 
-- **Instagram:** @pieza.editorial
+- **Instagram:** [@pieza.editorial](https://instagram.com/pieza.editorial)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @alfabetobogota
+- **Instagram:** [@alfabetobogota](https://instagram.com/alfabetobogota)
 
 ## Conexiones en el ecosistema
 

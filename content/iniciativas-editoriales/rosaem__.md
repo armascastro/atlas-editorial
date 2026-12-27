@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @rosaem__
+- **Instagram:** [@rosaem__](https://instagram.com/rosaem__)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente en Bogotá.
 
-- **Instagram:** @lutocorps
+- **Instagram:** [@lutocorps](https://instagram.com/lutocorps)
 
 ## Conexiones en el ecosistema
 

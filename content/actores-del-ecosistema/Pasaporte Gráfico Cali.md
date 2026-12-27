@@ -27,7 +27,7 @@ tags:
 
 Vincula artistas y talleres de gráfica
 
-- **Instagram:** @pasaportegraficocali
+- **Instagram:** [@pasaportegraficocali](https://instagram.com/pasaportegraficocali)
 
 ## Conexiones en el ecosistema
 

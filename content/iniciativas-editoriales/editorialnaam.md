@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente en Bogotá.
 
-- **Instagram:** @editorialnaam
+- **Instagram:** [@editorialnaam](https://instagram.com/editorialnaam)
 
 ## Conexiones en el ecosistema
 

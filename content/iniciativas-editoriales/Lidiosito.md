@@ -24,7 +24,7 @@ tags:
 
 Proyecto de ilustración y autoedición participante en Papel Caliente 2025.
 
-- **Instagram:** @lidiosito
+- **Instagram:** [@lidiosito](https://instagram.com/lidiosito)
 
 ## Conexiones en el ecosistema
 

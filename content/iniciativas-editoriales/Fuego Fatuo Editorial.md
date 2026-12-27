@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana participante en Papel Caliente y La Vuelta.
 
 - **Sitio web:** [link removed]
-- **Instagram:** @fuegofatuoeditorial
+- **Instagram:** [@fuegofatuoeditorial](https://instagram.com/fuegofatuoeditorial)
 
 ## Conexiones en el ecosistema
 

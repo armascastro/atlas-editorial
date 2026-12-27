@@ -28,7 +28,7 @@ tags:
 Laboratorio editorial y proyecto de gestión cultural nacido en Bogotá enfocado en dibujo, artes gráficas y publicaciones experimentales.
 
 - **Sitio web:** https://tiendavolcan.xyz
-- **Instagram:** @volcanproyecto
+- **Instagram:** [@volcanproyecto](https://instagram.com/volcanproyecto)
 
 ## Conexiones en el ecosistema
 

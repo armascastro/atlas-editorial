@@ -24,7 +24,7 @@ tags:
 
 Estudio / proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @arcwostudio
+- **Instagram:** [@arcwostudio](https://instagram.com/arcwostudio)
 
 ## Conexiones en el ecosistema
 

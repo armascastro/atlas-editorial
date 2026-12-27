@@ -25,7 +25,7 @@ tags:
 
 Editorial / proyecto de publicaciones independientes invitado desde Perú.
 
-- **Instagram:** @edicionesdeformes
+- **Instagram:** [@edicionesdeformes](https://instagram.com/edicionesdeformes)
 
 ## Conexiones en el ecosistema
 

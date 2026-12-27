@@ -27,7 +27,7 @@ tags:
 
 Editorial / proyecto de publicaciones independientes en Bogotá.
 
-- **Instagram:** @hoguera.ediciones
+- **Instagram:** [@hoguera.ediciones](https://instagram.com/hoguera.ediciones)
 
 ## Conexiones en el ecosistema
 

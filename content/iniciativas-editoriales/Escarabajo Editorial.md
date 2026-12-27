@@ -25,7 +25,7 @@ tags:
 Editorial independiente colombiana con amplio catálogo de narrativa, poesía y ensayo contemporáneo.
 
 - **Sitio web:** https://escarabajoeditorial.com/
-- **Instagram:** @escarabajo_editorial
+- **Instagram:** [@escarabajo_editorial](https://instagram.com/escarabajo_editorial)
 
 ## Conexiones en el ecosistema
 

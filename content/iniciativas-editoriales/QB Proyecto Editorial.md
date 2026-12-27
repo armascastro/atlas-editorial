@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente (q.b. proyecto editorial) enfocado en cómic e historieta.
 
-- **Instagram:** @qbproyectoeditorial
+- **Instagram:** [@qbproyectoeditorial](https://instagram.com/qbproyectoeditorial)
 
 ## Conexiones en el ecosistema
 

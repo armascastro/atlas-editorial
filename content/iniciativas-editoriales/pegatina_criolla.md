@@ -27,7 +27,7 @@ tags:
 
 Proyecto de gráfica, stickers y autoedición independiente en Bogotá.
 
-- **Instagram:** @pegatina_criolla
+- **Instagram:** [@pegatina_criolla](https://instagram.com/pegatina_criolla)
 
 ## Conexiones en el ecosistema
 

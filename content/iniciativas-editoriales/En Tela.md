@@ -28,7 +28,7 @@ tags:
 Proyecto editorial especializado en libros didácticos y cuentos confeccionados en tela para la primera infancia.
 
 - **Sitio web:** https://entelalibros.com/
-- **Instagram:** @entelalibros
+- **Instagram:** [@entelalibros](https://instagram.com/entelalibros)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente con sede en Bogotá participante en ARTBO Encuentro Editorial y La Vuelta.
 
-- **Instagram:** @manticoranavegante
+- **Instagram:** [@manticoranavegante](https://instagram.com/manticoranavegante)
 
 ## Conexiones en el ecosistema
 

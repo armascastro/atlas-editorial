@@ -27,7 +27,7 @@ tags:
 
 Taller artesanal de producción editorial y dibujo vinculado a Volcán Ediciones en Colombia.
 
-- **Instagram:** @elbosquetaller
+- **Instagram:** [@elbosquetaller](https://instagram.com/elbosquetaller)
 
 ## Conexiones en el ecosistema
 

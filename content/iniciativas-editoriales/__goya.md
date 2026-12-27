@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @__goya
+- **Instagram:** [@__goya](https://instagram.com/__goya)
 
 ## Conexiones en el ecosistema
 

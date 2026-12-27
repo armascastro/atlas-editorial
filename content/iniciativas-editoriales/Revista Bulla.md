@@ -27,7 +27,7 @@ tags:
 
 Publicación periódica independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @revistabulla
+- **Instagram:** [@revistabulla](https://instagram.com/revistabulla)
 
 ## Conexiones en el ecosistema
 

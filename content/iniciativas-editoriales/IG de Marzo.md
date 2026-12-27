@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @ig_de_marzo
+- **Instagram:** [@ig_de_marzo](https://instagram.com/ig_de_marzo)
 
 ## Conexiones en el ecosistema
 

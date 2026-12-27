@@ -24,7 +24,7 @@ tags:
 
 Iniciativa independiente de fanzines y publicaciones (pendiente de verificar ciudad y línea editorial).
 
-- **Instagram:** @salvese_quienpueda_
+- **Instagram:** [@salvese_quienpueda_](https://instagram.com/salvese_quienpueda_)
 
 ## Conexiones en el ecosistema
 

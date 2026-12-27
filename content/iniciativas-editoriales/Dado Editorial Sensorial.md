@@ -28,7 +28,7 @@ tags:
 Proyecto editorial con sede en el barrio Galerías (Bogotá) enfocado en libros sensoriales y diseño editorial (diseño universal).
 
 - **Sitio web:** https://www.dado.com.co/editorialsensorial
-- **Instagram:** @dado_dpt
+- **Instagram:** [@dado_dpt](https://instagram.com/dado_dpt)
 
 ## Conexiones en el ecosistema
 

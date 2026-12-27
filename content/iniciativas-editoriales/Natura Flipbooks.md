@@ -24,7 +24,7 @@ tags:
 
 Editorial de flipbooks y libros-objeto participante en Papel Caliente 2025.
 
-- **Instagram:** @naturaflipbooks
+- **Instagram:** [@naturaflipbooks](https://instagram.com/naturaflipbooks)
 
 ## Conexiones en el ecosistema
 

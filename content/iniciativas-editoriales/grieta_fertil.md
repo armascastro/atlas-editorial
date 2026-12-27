@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @grieta_fertil
+- **Instagram:** [@grieta_fertil](https://instagram.com/grieta_fertil)
 
 ## Conexiones en el ecosistema
 

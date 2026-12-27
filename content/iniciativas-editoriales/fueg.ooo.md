@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @fueg.ooo
+- **Instagram:** [@fueg.ooo](https://instagram.com/fueg.ooo)
 
 ## Conexiones en el ecosistema
 

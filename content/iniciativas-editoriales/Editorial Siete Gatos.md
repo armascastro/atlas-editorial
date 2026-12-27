@@ -28,7 +28,7 @@ tags:
 Editorial infantil y juvenil que desarrolla publicaciones en formatos tanto impresos (análogos) como digitales.
 
 - **Sitio web:** https://editorialsietegatos.wixsite.com/misitio-2
-- **Instagram:** @editorial7gatos
+- **Instagram:** [@editorial7gatos](https://instagram.com/editorial7gatos)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Proyecto artístico y gráfico independiente con presencia en circuitos de autoedición.
 
-- **Instagram:** @humoblackart
+- **Instagram:** [@humoblackart](https://instagram.com/humoblackart)
 
 ## Conexiones en el ecosistema
 

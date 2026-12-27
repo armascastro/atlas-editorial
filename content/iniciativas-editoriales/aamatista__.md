@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @aamatista__
+- **Instagram:** [@aamatista__](https://instagram.com/aamatista__)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Proyecto de ilustración y libros ilustrados infantiles de Raúl Orozco (Medellín, 1985).
 
-- **Instagram:** @raeioul
+- **Instagram:** [@raeioul](https://instagram.com/raeioul)
 
 ## Conexiones en el ecosistema
 

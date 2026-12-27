@@ -25,7 +25,7 @@ tags:
 
 Proyecto artístico y gráfico invitado desde Chile.
 
-- **Instagram:** @insurgentearte.cl
+- **Instagram:** [@insurgentearte.cl](https://instagram.com/insurgentearte.cl)
 
 ## Conexiones en el ecosistema
 

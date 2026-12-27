@@ -28,7 +28,7 @@ tags:
 Editorial independiente colombiana dedicada a impulsar voces literarias emergentes en narrativa y poesía.
 
 - **Sitio web:** https://www.favilaeditorial.com
-- **Instagram:** @favilaeditorial
+- **Instagram:** [@favilaeditorial](https://instagram.com/favilaeditorial)
 
 ## Conexiones en el ecosistema
 

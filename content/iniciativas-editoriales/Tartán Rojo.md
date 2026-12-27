@@ -28,7 +28,7 @@ tags:
 Editorial/tienda independiente que comercializa y edita proyectos ilustrados y bestiarios (como Bestiario Andino).
 
 - **Sitio web:** https://tartanrojo.com/
-- **Instagram:** @tartan_rojo
+- **Instagram:** [@tartan_rojo](https://instagram.com/tartan_rojo)
 
 ## Conexiones en el ecosistema
 

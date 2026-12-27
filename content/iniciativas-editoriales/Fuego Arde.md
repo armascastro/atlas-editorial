@@ -27,7 +27,7 @@ tags:
 
 Estudio gráfico y editorial independiente (El maldito taller / Fuego Arde) con sede en Cali, participante en el circuito de Bellas Artes y ferias subterráneas.
 
-- **Instagram:** @fuego.arde
+- **Instagram:** [@fuego.arde](https://instagram.com/fuego.arde)
 
 ## Conexiones en el ecosistema
 

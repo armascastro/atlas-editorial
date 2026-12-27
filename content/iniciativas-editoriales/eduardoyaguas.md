@@ -25,7 +25,7 @@ tags:
 
 Proyecto gráfico / editorial invitado desde Perú.
 
-- **Instagram:** @eduardoyaguas
+- **Instagram:** [@eduardoyaguas](https://instagram.com/eduardoyaguas)
 
 ## Conexiones en el ecosistema
 

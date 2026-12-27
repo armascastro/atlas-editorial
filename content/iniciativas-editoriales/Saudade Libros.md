@@ -28,7 +28,7 @@ tags:
 Editorial independiente colombiana enfocada en narrativas disidentes.
 
 - **Sitio web:** https://saudadelibros.com//
-- **Instagram:** @saudadelibros
+- **Instagram:** [@saudadelibros](https://instagram.com/saudadelibros)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Fundación editorial bogotana creadora de la Revista Cucú y publicaciones ilustradas dirigidas a la primera infancia.
 
 - **Sitio web:** https://revistacucu.com
-- **Instagram:** @revistacucu
+- **Instagram:** [@revistacucu](https://instagram.com/revistacucu)
 
 ## Conexiones en el ecosistema
 

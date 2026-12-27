@@ -27,7 +27,7 @@ tags:
 
 Taller y servicio de impresión y producción editorial independiente en Bogotá (Engativá).
 
-- **Instagram:** @mochiclubprint
+- **Instagram:** [@mochiclubprint](https://instagram.com/mochiclubprint)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana enfocada en literatura infantil y juvenil antirracista que celebra las identidades afro e indígenas colombianas.
 
 - **Sitio web:** https://www.editorialtagigo.com/
-- **Instagram:** @editorialtagigo
+- **Instagram:** [@editorialtagigo](https://instagram.com/editorialtagigo)
 
 ## Conexiones en el ecosistema
 

@@ -25,7 +25,7 @@ tags:
 
 Invitado internacional (México/Perú) en circuito de feria gráfica y fanzines.
 
-- **Instagram:** @rock_y_amistad
+- **Instagram:** [@rock_y_amistad](https://instagram.com/rock_y_amistad)
 
 ## Conexiones en el ecosistema
 

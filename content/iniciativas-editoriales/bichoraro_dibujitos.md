@@ -25,7 +25,7 @@ tags:
 
 Proyecto de ilustración y gráfica invitado desde Perú.
 
-- **Instagram:** @bichoraro_dibujitos
+- **Instagram:** [@bichoraro_dibujitos](https://instagram.com/bichoraro_dibujitos)
 
 ## Conexiones en el ecosistema
 

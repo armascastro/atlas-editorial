@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @belasttian
+- **Instagram:** [@belasttian](https://instagram.com/belasttian)
 
 ## Conexiones en el ecosistema
 

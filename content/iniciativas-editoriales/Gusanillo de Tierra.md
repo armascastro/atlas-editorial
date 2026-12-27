@@ -27,7 +27,7 @@ tags:
 
 Proyecto de cómic e historieta de Miguel Ángel Vallejo centrado en relatos cotidianos, humor gráfico y cultura popular de Soacha.
 
-- **Instagram:** @gusanillodetierra
+- **Instagram:** [@gusanillodetierra](https://instagram.com/gusanillodetierra)
 
 ## Conexiones en el ecosistema
 

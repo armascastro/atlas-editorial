@@ -24,7 +24,7 @@ tags:
 
 Proyecto gráfico y de cómic independiente (PEC - El paraíso de Pec) centrado en narrativas gráficas e ilustración.
 
-- **Instagram:** @paraisodepec
+- **Instagram:** [@paraisodepec](https://instagram.com/paraisodepec)
 
 ## Conexiones en el ecosistema
 

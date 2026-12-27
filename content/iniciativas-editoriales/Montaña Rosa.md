@@ -27,7 +27,7 @@ tags:
 
 Editorial/proyecto independiente con sede en Bogotá participante en Papel Caliente 2025/2026 y La Vuelta 2026.
 
-- **Instagram:** @montana__rosa
+- **Instagram:** [@montana__rosa](https://instagram.com/montana__rosa)
 
 ## Conexiones en el ecosistema
 

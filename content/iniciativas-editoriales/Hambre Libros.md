@@ -27,7 +27,7 @@ tags:
 
 Editorial colombiana de literatura ilustrada que trabaja con artistas gráficos en el rescate de libros olvidados, salvajes y peligrosos.
 
-- **Instagram:** @hambrelibros
+- **Instagram:** [@hambrelibros](https://instagram.com/hambrelibros)
 
 ## Conexiones en el ecosistema
 

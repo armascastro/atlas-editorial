@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial liderado por Laura Bernal Rodríguez que produce libros y libretas 100% a mano con encuadernación artesanal y collage en tirajes cortos.
 
-- **Instagram:** @infinitos.lugares
+- **Instagram:** [@infinitos.lugares](https://instagram.com/infinitos.lugares)
 
 ## Conexiones en el ecosistema
 

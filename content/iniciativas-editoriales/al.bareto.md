@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @al.bareto
+- **Instagram:** [@al.bareto](https://instagram.com/al.bareto)
 
 ## Conexiones en el ecosistema
 

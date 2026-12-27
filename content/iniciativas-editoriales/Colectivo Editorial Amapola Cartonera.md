@@ -27,7 +27,7 @@ tags:
 
 Editorial cartonera bogotana fundada en 2011–2012 (barrio 7 de Agosto) que fabrica libros con cartón reciclado y trabaja procesos comunitarios y de memoria territorial.
 
-- **Instagram:** @amapolacartonera
+- **Instagram:** [@amapolacartonera](https://instagram.com/amapolacartonera)
 
 ## Conexiones en el ecosistema
 

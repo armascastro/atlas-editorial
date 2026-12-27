@@ -25,7 +25,7 @@ tags:
 Editorial independiente bogotana enfocada en narrativa, memoria urbana y rescate literario.
 
 - **Sitio web:** https://isladelibros.mailchimpsites.com
-- **Instagram:** @isladelibros_
+- **Instagram:** [@isladelibros_](https://instagram.com/isladelibros_)
 
 ## Conexiones en el ecosistema
 

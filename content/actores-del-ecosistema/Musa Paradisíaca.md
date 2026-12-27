@@ -27,7 +27,7 @@ tags:
 
 Colectivo editorial y plataforma independiente participante en ARTBO 2025/2026 y Papel Caliente.
 
-- **Instagram:** @musaparadisiaca.xyz
+- **Instagram:** [@musaparadisiaca.xyz](https://instagram.com/musaparadisiaca.xyz)
 
 ## Conexiones en el ecosistema
 

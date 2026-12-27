@@ -28,7 +28,7 @@ tags:
 Editorial independiente colombiana que ofrece servicios editoriales y catálogo literario propio.
 
 - **Sitio web:** https://letrascatatumbo.com/
-- **Instagram:** @catatumbo_editorial
+- **Instagram:** [@catatumbo_editorial](https://instagram.com/catatumbo_editorial)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @dostristestigres_
+- **Instagram:** [@dostristestigres_](https://instagram.com/dostristestigres_)
 
 ## Conexiones en el ecosistema
 

@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @daluuque
+- **Instagram:** [@daluuque](https://instagram.com/daluuque)
 
 ## Conexiones en el ecosistema
 

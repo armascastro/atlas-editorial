@@ -28,7 +28,7 @@ tags:
 Librería independiente y espacio editorial con sede en Bogotá (calle 69 #10A-09).
 
 - **Sitio web:** https://nada.com.co/
-- **Instagram:** @nadabogota
+- **Instagram:** [@nadabogota](https://instagram.com/nadabogota)
 
 ## Conexiones en el ecosistema
 

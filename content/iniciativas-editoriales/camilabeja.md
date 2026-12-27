@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @camilabeja
+- **Instagram:** [@camilabeja](https://instagram.com/camilabeja)
 
 ## Conexiones en el ecosistema
 

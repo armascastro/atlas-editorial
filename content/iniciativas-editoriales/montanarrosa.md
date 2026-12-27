@@ -27,7 +27,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente en Bogotá.
 
-- **Instagram:** @montanarrosa
+- **Instagram:** [@montanarrosa](https://instagram.com/montanarrosa)
 
 ## Conexiones en el ecosistema
 

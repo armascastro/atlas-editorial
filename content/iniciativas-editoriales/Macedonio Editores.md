@@ -24,7 +24,7 @@ tags:
 
 Editorial independiente vinculada a proyectos de poesía, serigrafía y rescate de pensamiento crítico (como El Manifiesto de la Mujer de Blanca de Moncaleano en alianza con Makerspace Editorial).
 
-- **Instagram:** @macedonioedita
+- **Instagram:** [@macedonioedita](https://instagram.com/macedonioedita)
 
 ## Conexiones en el ecosistema
 

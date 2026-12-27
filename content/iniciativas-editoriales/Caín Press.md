@@ -28,7 +28,7 @@ tags:
 Iniciativa editorial nacida en 2005 en Bogotá enfocada en libros que surgen de la subjetividad afectiva, el arte contemporáneo y la gráfica.
 
 - **Sitio web:** https://cainpress.com/
-- **Instagram:** @cainpress_
+- **Instagram:** [@cainpress_](https://instagram.com/cainpress_)
 
 ## Conexiones en el ecosistema
 

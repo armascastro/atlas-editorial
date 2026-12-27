@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente participante en Papel Caliente 2025.
 
-- **Instagram:** @me.plan.to
+- **Instagram:** [@me.plan.to](https://instagram.com/me.plan.to)
 
 ## Conexiones en el ecosistema
 

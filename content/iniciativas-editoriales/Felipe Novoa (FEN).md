@@ -28,7 +28,7 @@ tags:
 Ilustrador y artista gráfico cuyo trabajo incorpora referentes de la gráfica popular.
 
 - **Sitio web:** https://www.behance.net/felipenovoafen
-- **Instagram:** @felipenovoafen
+- **Instagram:** [@felipenovoafen](https://instagram.com/felipenovoafen)
 
 ## Conexiones en el ecosistema
 

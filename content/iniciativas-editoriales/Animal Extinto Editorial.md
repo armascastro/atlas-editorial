@@ -28,7 +28,7 @@ tags:
 Proyecto editorial independiente colombiano fundado en 2015.
 
 - **Sitio web:** [link removed]
-- **Instagram:** @animalextintoeditorial
+- **Instagram:** [@animalextintoeditorial](https://instagram.com/animalextintoeditorial)
 
 ## Conexiones en el ecosistema
 

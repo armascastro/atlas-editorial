@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente y taller de risografía con sede en Cali dedicado a contenido editorial y curatorial.
 
-- **Instagram:** @luciaediciones
+- **Instagram:** [@luciaediciones](https://instagram.com/luciaediciones)
 
 ## Conexiones en el ecosistema
 

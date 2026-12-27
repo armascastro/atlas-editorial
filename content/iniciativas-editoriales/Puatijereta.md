@@ -27,7 +27,7 @@ tags:
 
 Laboratorio de exploración editorial, gráfica y poética dirigido por Paula Castillo, centrado en la experimentación de formatos.
 
-- **Instagram:** @puatijereta
+- **Instagram:** [@puatijereta](https://instagram.com/puatijereta)
 
 ## Conexiones en el ecosistema
 

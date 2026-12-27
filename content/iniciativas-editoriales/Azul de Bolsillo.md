@@ -27,7 +27,7 @@ tags:
 
 Laboratorio editorial independiente con sede en Cali dedicado a fanzines, libros de bolsillo y exploración gráfica.
 
-- **Instagram:** @azuldebolsillo
+- **Instagram:** [@azuldebolsillo](https://instagram.com/azuldebolsillo)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Ilustradora de libros infantiles y desarrollo visual basada en Bogotá.
 
 - **Sitio web:** https://ocarinacampos.portfoliobox.net/
-- **Instagram:** @ocarina.campos
+- **Instagram:** [@ocarina.campos](https://instagram.com/ocarina.campos)
 
 ## Conexiones en el ecosistema
 

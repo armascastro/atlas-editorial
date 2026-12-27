@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial independiente con sede en Bogotá participante en ARTBO Encuentro Editorial 2026 y La Vuelta 2026.
 
-- **Instagram:** @l.a.f.e_
+- **Instagram:** [@l.a.f.e_](https://instagram.com/l.a.f.e_)
 
 ## Conexiones en el ecosistema
 

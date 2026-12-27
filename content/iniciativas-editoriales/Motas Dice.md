@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial participante en ferias como Revuelta Gráfica FCE 2025 y Papel Caliente.
 
-- **Instagram:** @motasdice
+- **Instagram:** [@motasdice](https://instagram.com/motasdice)
 
 ## Conexiones en el ecosistema
 

@@ -25,7 +25,7 @@ tags:
 
 Taller gráfico / editorial invitado desde Perú.
 
-- **Instagram:** @tallerlacomplice
+- **Instagram:** [@tallerlacomplice](https://instagram.com/tallerlacomplice)
 
 ## Conexiones en el ecosistema
 

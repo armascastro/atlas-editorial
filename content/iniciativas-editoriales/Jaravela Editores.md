@@ -28,7 +28,7 @@ tags:
 Editorial independiente colombiana (con raíces en Manizales y operación en Bogotá) dedicada a narrativa contemporánea y ensayo.
 
 - **Sitio web:** https://jaravela.com/
-- **Instagram:** @jaravelaeditores
+- **Instagram:** [@jaravelaeditores](https://instagram.com/jaravelaeditores)
 
 ## Conexiones en el ecosistema
 

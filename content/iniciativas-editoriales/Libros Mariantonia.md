@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial independiente con sede en Bogotá participante en ARTBO 2026 y Papel Caliente 2026.
 
-- **Instagram:** @librosmariantonia
+- **Instagram:** [@librosmariantonia](https://instagram.com/librosmariantonia)
 
 ## Conexiones en el ecosistema
 

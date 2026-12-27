@@ -28,7 +28,7 @@ tags:
 Plataforma editorial nacida en 2019 que genera proyectos colaborativos, fotolibros y dinámicas pedagógicas alrededor de la fotografía en Colombia.
 
 - **Sitio web:** https://www.aquiyalla.org
-- **Instagram:** @_a_q_u_i_y_a_l_l_a_
+- **Instagram:** [@_a_q_u_i_y_a_l_l_a_](https://instagram.com/_a_q_u_i_y_a_l_l_a_)
 
 ## Conexiones en el ecosistema
 

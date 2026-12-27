@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente fundada en 2010 en Bogotá enfocada en libros de artista y proyectos de arte joven colombiano.
 
-- **Instagram:** @jardin_publicaciones
+- **Instagram:** [@jardin_publicaciones](https://instagram.com/jardin_publicaciones)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Ana María Gómez Sanclemente, ilustradora, autora de cómic y artista gráfica independiente.
 
 - **Sitio web:** https://nanasanclemente.com/about
-- **Instagram:** @nana_sanclemente
+- **Instagram:** [@nana_sanclemente](https://instagram.com/nana_sanclemente)
 
 ## Conexiones en el ecosistema
 

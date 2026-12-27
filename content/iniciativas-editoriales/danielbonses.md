@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @danielbonses
+- **Instagram:** [@danielbonses](https://instagram.com/danielbonses)
 
 ## Conexiones en el ecosistema
 

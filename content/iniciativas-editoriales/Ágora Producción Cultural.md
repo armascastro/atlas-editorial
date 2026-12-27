@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial y de gestión cultural participante en el Festival Grita 2026 y Papel Caliente 2026.
 
-- **Instagram:** @agora_produccion_cultural
+- **Instagram:** [@agora_produccion_cultural](https://instagram.com/agora_produccion_cultural)
 
 ## Conexiones en el ecosistema
 

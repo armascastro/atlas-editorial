@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @manch_ao
+- **Instagram:** [@manch_ao](https://instagram.com/manch_ao)
 
 ## Conexiones en el ecosistema
 

@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @mamarrachaag
+- **Instagram:** [@mamarrachaag](https://instagram.com/mamarrachaag)
 
 ## Conexiones en el ecosistema
 

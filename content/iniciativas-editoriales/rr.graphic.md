@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @rr.graphic
+- **Instagram:** [@rr.graphic](https://instagram.com/rr.graphic)
 
 ## Conexiones en el ecosistema
 

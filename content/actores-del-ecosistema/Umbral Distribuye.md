@@ -28,7 +28,7 @@ tags:
 Distribuidora independiente de libros con sede en Bogotá participante en FILBo Emprende, Fiesta del Libro y Papel Caliente.
 
 - **Sitio web:** https://www.umbraldistribuye.co/
-- **Instagram:** @umbraldistribuye
+- **Instagram:** [@umbraldistribuye](https://instagram.com/umbraldistribuye)
 
 ## Conexiones en el ecosistema
 

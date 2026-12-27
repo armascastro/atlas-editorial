@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial independiente con sede en Bogotá participante en ARTBO Encuentro Editorial 2026.
 
-- **Instagram:** @aguacerito0o
+- **Instagram:** [@aguacerito0o](https://instagram.com/aguacerito0o)
 
 ## Conexiones en el ecosistema
 

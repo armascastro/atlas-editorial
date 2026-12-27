@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @verdeavecess
+- **Instagram:** [@verdeavecess](https://instagram.com/verdeavecess)
 
 ## Conexiones en el ecosistema
 

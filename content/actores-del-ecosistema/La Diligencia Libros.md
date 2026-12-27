@@ -28,7 +28,7 @@ tags:
 Librería virtual y distribuidora de editoriales independientes colombianas con más de 40 sellos en catálogo.
 
 - **Sitio web:** https://ladiligencialibros.com/
-- **Instagram:** @ladiligencialibros
+- **Instagram:** [@ladiligencialibros](https://instagram.com/ladiligencialibros)
 
 ## Conexiones en el ecosistema
 

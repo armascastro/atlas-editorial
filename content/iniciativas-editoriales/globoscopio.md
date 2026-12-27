@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @globoscopio
+- **Instagram:** [@globoscopio](https://instagram.com/globoscopio)
 
 ## Conexiones en el ecosistema
 

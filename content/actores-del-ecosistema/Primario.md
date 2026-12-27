@@ -28,7 +28,7 @@ tags:
 Estudio y taller de diseño editorial, merchandising y gestión cultural liderado por Julián B. Ramírez.
 
 - **Sitio web:** https://primario.co/about
-- **Instagram:** @primario.co
+- **Instagram:** [@primario.co](https://instagram.com/primario.co)
 
 ## Conexiones en el ecosistema
 

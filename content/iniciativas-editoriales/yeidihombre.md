@@ -24,7 +24,7 @@ tags:
 
 Proyecto de gráfica y autoedición independiente.
 
-- **Instagram:** @yeidihombre
+- **Instagram:** [@yeidihombre](https://instagram.com/yeidihombre)
 
 ## Conexiones en el ecosistema
 

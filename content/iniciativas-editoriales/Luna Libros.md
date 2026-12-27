@@ -27,7 +27,7 @@ tags:
 
 Editorial independiente colombiana fundada en 2008 en Bogotá que publica libros sobre América Latina, su geografía e historia.
 
-- **Instagram:** @luna_libros
+- **Instagram:** [@luna_libros](https://instagram.com/luna_libros)
 
 ## Conexiones en el ecosistema
 

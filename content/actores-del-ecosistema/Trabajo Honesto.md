@@ -24,7 +24,7 @@ tags:
 
 Taller gráfico independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @trabajo__honesto
+- **Instagram:** [@trabajo__honesto](https://instagram.com/trabajo__honesto)
 
 ## Conexiones en el ecosistema
 

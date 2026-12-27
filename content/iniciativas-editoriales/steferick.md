@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @steferick
+- **Instagram:** [@steferick](https://instagram.com/steferick)
 
 ## Conexiones en el ecosistema
 

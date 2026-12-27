@@ -28,7 +28,7 @@ tags:
 Periódico digital e impreso de comunicación alternativa en Bogotá (Techotiba) dedicado a la crónica barrial, reportaje gráfico y memoria comunitaria.
 
 - **Sitio web:** https://elcallejero.com.co
-- **Instagram:** @periodicoelcallejero
+- **Instagram:** [@periodicoelcallejero](https://instagram.com/periodicoelcallejero)
 
 ## Conexiones en el ecosistema
 

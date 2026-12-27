@@ -24,7 +24,7 @@ tags:
 
 Proyecto editorial independiente de cómic participante en Papel Caliente 2026.
 
-- **Instagram:** @globocomics
+- **Instagram:** [@globocomics](https://instagram.com/globocomics)
 
 ## Conexiones en el ecosistema
 

@@ -28,7 +28,7 @@ tags:
 Café y editorial independiente en Bogotá que combina venta de café de origen con publicaciones literarias propias.
 
 - **Sitio web:** https://genoveva.com.co/
-- **Instagram:** @genovevacafe
+- **Instagram:** [@genovevacafe](https://instagram.com/genovevacafe)
 
 ## Conexiones en el ecosistema
 

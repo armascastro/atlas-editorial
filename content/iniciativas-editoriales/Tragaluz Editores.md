@@ -28,7 +28,7 @@ tags:
 Editorial independiente de Medellín (El Poblado) reconocida por sus ediciones cuidadas, literatura contemporánea, poesía y libro ilustrado.
 
 - **Sitio web:** https://www.tragaluzeditores.com
-- **Instagram:** @tragaluzeditores
+- **Instagram:** [@tragaluzeditores](https://instagram.com/tragaluzeditores)
 
 ## Conexiones en el ecosistema
 

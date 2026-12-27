@@ -28,7 +28,7 @@ tags:
 Plataforma editorial interdisciplinaria a cargo de Catalina Vargas Tovar, enfocada en literatura, arte, ecología y narrativas contemporáneas.
 
 - **Sitio web:** https://www.cajondesastre.com.co
-- **Instagram:** @editorial_cajon_de_sastre
+- **Instagram:** [@editorial_cajon_de_sastre](https://instagram.com/editorial_cajon_de_sastre)
 
 ## Conexiones en el ecosistema
 

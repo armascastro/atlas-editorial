@@ -25,7 +25,7 @@ tags:
 Sello editorial vinculado a Viento Teatro que publica obras basadas en la investigación artística y el patrimonio cultural de Colombia.
 
 - **Sitio web:** https://vientoediciones.com/
-- **Instagram:** @vientoediciones
+- **Instagram:** [@vientoediciones](https://instagram.com/vientoediciones)
 
 ## Conexiones en el ecosistema
 

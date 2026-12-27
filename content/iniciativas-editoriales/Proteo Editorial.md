@@ -28,7 +28,7 @@ tags:
 Casa editorial independiente enfocada en el libro-objeto y la literatura alternativa y experimental.
 
 - **Sitio web:** https://proteoeditorial.com/
-- **Instagram:** @proteoeditorial
+- **Instagram:** [@proteoeditorial](https://instagram.com/proteoeditorial)
 
 ## Conexiones en el ecosistema
 

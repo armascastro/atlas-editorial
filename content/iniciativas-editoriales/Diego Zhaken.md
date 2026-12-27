@@ -27,7 +27,7 @@ tags:
 
 Historietista e ilustrador bogotano (1990) autor de cómic independiente sobre el quehacer editorial y la autopublicación en Colombia.
 
-- **Instagram:** @diegozhaken
+- **Instagram:** [@diegozhaken](https://instagram.com/diegozhaken)
 
 ## Conexiones en el ecosistema
 

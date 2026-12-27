@@ -27,7 +27,7 @@ tags:
 
 Proyecto de cómic, fanzine y autoedición participante en ZAE FILBo 2026, Ciudad de Artistas SOFA 2026 y Papel Caliente.
 
-- **Instagram:** @sapo_farsante
+- **Instagram:** [@sapo_farsante](https://instagram.com/sapo_farsante)
 
 ## Conexiones en el ecosistema
 

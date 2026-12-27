@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial independiente dirigido por Isabela Olano Leiva.
 
-- **Instagram:** @el_enredo_editorial
+- **Instagram:** [@el_enredo_editorial](https://instagram.com/el_enredo_editorial)
 
 ## Conexiones en el ecosistema
 

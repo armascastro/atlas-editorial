@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @mano.fantasma
+- **Instagram:** [@mano.fantasma](https://instagram.com/mano.fantasma)
 
 ## Conexiones en el ecosistema
 

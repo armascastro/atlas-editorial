@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @_sntxs_
+- **Instagram:** [@_sntxs_](https://instagram.com/_sntxs_)
 
 ## Conexiones en el ecosistema
 

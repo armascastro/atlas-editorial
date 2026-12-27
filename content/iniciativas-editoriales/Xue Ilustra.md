@@ -27,7 +27,7 @@ tags:
 
 Proyecto de Laura Riaño, ilustradora y autora de libro-álbum y fanzines (como Lumpen proletariat).
 
-- **Instagram:** @xueilustra_shop
+- **Instagram:** [@xueilustra_shop](https://instagram.com/xueilustra_shop)
 
 ## Conexiones en el ecosistema
 

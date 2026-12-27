@@ -27,7 +27,7 @@ tags:
 
 Dibujante y autor de cómic independiente colombiano participante en antologías y ferias de autoedición.
 
-- **Instagram:** @henrydiaz.p
+- **Instagram:** [@henrydiaz.p](https://instagram.com/henrydiaz.p)
 
 ## Conexiones en el ecosistema
 

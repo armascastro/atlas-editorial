@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @diegosabogal
+- **Instagram:** [@diegosabogal](https://instagram.com/diegosabogal)
 
 ## Conexiones en el ecosistema
 

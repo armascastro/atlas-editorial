@@ -27,7 +27,7 @@ tags:
 
 Proyecto gráfico / de autoedición independiente en Bogotá.
 
-- **Instagram:** @elchokojp
+- **Instagram:** [@elchokojp](https://instagram.com/elchokojp)
 
 ## Conexiones en el ecosistema
 

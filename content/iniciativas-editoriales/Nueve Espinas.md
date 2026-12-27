@@ -27,7 +27,7 @@ tags:
 
 Proyecto editorial independiente con sede en Cali vinculado al circuito Pasaporte Gráfico.
 
-- **Instagram:** @nueve.espinas
+- **Instagram:** [@nueve.espinas](https://instagram.com/nueve.espinas)
 
 ## Conexiones en el ecosistema
 

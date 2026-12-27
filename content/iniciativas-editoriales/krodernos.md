@@ -27,7 +27,7 @@ tags:
 
 Proyecto de publicaciones / cuadernos independientes en Bogotá.
 
-- **Instagram:** @krodernos
+- **Instagram:** [@krodernos](https://instagram.com/krodernos)
 
 ## Conexiones en el ecosistema
 

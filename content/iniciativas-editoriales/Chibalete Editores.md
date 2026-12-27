@@ -28,7 +28,7 @@ tags:
 Editorial independiente bogotana de literatura infantil y juvenil, clásicos ilustrados y no ficción, con programas pedagógicos y biblioteca digital.
 
 - **Sitio web:** https://chibaleteeditores.com
-- **Instagram:** @chibaleteeditores
+- **Instagram:** [@chibaleteeditores](https://instagram.com/chibaleteeditores)
 
 ## Conexiones en el ecosistema
 

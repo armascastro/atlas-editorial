@@ -27,7 +27,7 @@ tags:
 
 Proyecto de cómic y publicaciones independientes de Cali.
 
-- **Instagram:** @el.cerrao.comics
+- **Instagram:** [@el.cerrao.comics](https://instagram.com/el.cerrao.comics)
 
 ## Conexiones en el ecosistema
 

@@ -24,7 +24,7 @@ tags:
 
 Editorial independiente participante en Papel Caliente 2026.
 
-- **Instagram:** @perrodelpeloton
+- **Instagram:** [@perrodelpeloton](https://instagram.com/perrodelpeloton)
 
 ## Conexiones en el ecosistema
 
