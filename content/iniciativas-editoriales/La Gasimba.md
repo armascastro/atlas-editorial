@@ -35,4 +35,4 @@ Colectivo gráfico fundado en 2019 que edita y distribuye autopublicación, estu
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

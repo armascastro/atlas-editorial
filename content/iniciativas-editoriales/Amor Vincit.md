@@ -33,4 +33,4 @@ Editorial independiente fundada en Bogotá en 2023 dedicada a la edición de tex
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

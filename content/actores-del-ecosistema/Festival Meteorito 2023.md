@@ -29,4 +29,4 @@ Segunda edición del Festival Meteorito (sábado 13 de mayo de 2023, 2 a 8 p.m.,
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

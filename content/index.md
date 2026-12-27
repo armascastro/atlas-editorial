@@ -45,4 +45,4 @@ Cada ficha enlaza hacia ferias, talleres de impresión, librerías, distribuidor
 
 ---
 
-*¿Tu proyecto hace parte del ecosistema editorial independiente en Colombia? [Actualiza o agrega un proyecto](URL_DEL_FORMULARIO)*
+*¿Tu proyecto hace parte del ecosistema editorial independiente en Colombia? [Actualiza o agrega un proyecto](https://forms.gle/1WhD71CgTba1sN5bA)*

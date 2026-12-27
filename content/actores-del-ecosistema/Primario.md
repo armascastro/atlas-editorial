@@ -36,4 +36,4 @@ Estudio y taller de diseño editorial, merchandising y gestión cultural liderad
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

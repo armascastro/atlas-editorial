@@ -33,4 +33,4 @@ Invitado internacional (México/Perú) en circuito de feria gráfica y fanzines.
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

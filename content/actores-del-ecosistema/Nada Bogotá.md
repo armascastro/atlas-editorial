@@ -36,4 +36,4 @@ Librería independiente y espacio editorial con sede en Bogotá (calle 69 #10A-0
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

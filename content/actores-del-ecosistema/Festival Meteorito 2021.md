@@ -29,4 +29,4 @@ Primera edición del Festival Meteorito (sábado 26 de junio de 2021, Casa Meteo
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

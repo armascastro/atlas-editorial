@@ -37,4 +37,4 @@ Laboratorio editorial y proyecto de gestión cultural nacido en Bogotá enfocado
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

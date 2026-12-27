@@ -35,4 +35,4 @@ Taller y espacio gráfico independiente con sede en Bogotá (calle 61A #17-26).
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

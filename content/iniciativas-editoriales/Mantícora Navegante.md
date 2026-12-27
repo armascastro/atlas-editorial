@@ -35,4 +35,4 @@ Editorial independiente con sede en Bogotá participante en ARTBO Encuentro Edit
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

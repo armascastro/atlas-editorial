@@ -35,4 +35,4 @@ Proyecto de gráfica, club de collage y fanzines en Cali, vinculado a circuitos 
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

@@ -29,4 +29,4 @@ Cuarta edición del Festival Meteorito (sábado 2 y domingo 3 de agosto de 2025,
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

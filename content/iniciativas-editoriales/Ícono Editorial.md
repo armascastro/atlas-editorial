@@ -33,4 +33,4 @@ Editorial independiente bogotana (Icono Editorial S.A.S.) comprometida con la bi
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

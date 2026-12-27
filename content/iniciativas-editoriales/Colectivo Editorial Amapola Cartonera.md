@@ -35,4 +35,4 @@ Editorial cartonera bogotana fundada en 2011–2012 (barrio 7 de Agosto) que fab
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

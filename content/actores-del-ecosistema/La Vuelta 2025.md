@@ -29,4 +29,4 @@ V Feria Nacional de Editoriales Independientes (11-16 dic 2025, Biblioteca Públ
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

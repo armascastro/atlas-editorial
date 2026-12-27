@@ -31,4 +31,4 @@ Centro cultural independiente en Bogotá (Cra. 17 #36-32) que alberga el espacio
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

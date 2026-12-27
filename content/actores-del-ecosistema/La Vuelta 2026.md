@@ -29,4 +29,4 @@ VI Feria de Editoriales Independientes (10-13 dic 2026, Biblioteca Pública Virg
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

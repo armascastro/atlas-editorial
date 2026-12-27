@@ -35,4 +35,4 @@ Proyecto editorial liderado por Laura Bernal Rodríguez que produce libros y lib
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

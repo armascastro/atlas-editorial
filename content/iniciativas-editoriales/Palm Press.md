@@ -36,4 +36,4 @@ Editorial independiente fundada en 2019 por Ana María Lozano, dedicada a narrat
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

@@ -30,4 +30,4 @@ Sello editorial (Libra Libros Proyectos) con publicaciones sobre cultura e histo
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*

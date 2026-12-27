@@ -35,4 +35,4 @@ Proyecto editorial y colectivo gráfico con sede en Cali, vinculado a Casa Talle
 
 ---
 
-*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](URL_DEL_FORMULARIO)*
+*¿Eres parte de este proyecto? [Actualiza o completa esta ficha](https://forms.gle/1WhD71CgTba1sN5bA)*
