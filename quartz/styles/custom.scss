@@ -43,7 +43,13 @@ a.internal.tag-link,
   border-radius: var(--radius-sm);
 }
 
-// Barra superior limpia y fija en escritorio
+// Compactar título del sitio en la barra izquierda
+.page-title {
+  font-size: 1.25rem !important;
+  line-height: 1.2 !important;
+  margin-bottom: 0.75rem;
+}
+
 @media all and (min-width: 800px) {
   .page > #quartz-body > .sidebar.left {
     position: sticky;
@@ -53,14 +59,21 @@ a.internal.tag-link,
   }
 }
 
+// Ocultar el título H1 redundante solo cuando la página tiene el Hero modular
+.page-header:has(+ article .atlas-hero),
+.center:has(.atlas-hero) .article-title {
+  display: none;
+}
+
 // ============================================================================
 // 3. Listados de directorio (PageList / FolderPage / TagPage)
 // ============================================================================
 .page-listing .section {
-  grid-template-columns: 1fr auto;
-  padding: 0.65rem 0.25rem;
+  display: grid;
+  grid-template-columns: minmax(180px, 1.3fr) 1.7fr;
+  padding: 0.6rem 0.25rem;
   border-bottom: 1px solid var(--gray);
-  align-items: baseline;
+  align-items: center;
   gap: 0.75rem;
 
   .meta {
@@ -71,11 +84,54 @@ a.internal.tag-link,
   .desc a {
     color: var(--secondary);
     font-weight: 600;
+    font-size: 0.96rem;
     margin: 0;
   }
 
   .desc a:hover {
     color: var(--tertiary);
+  }
+
+  // Etiquetas en píldoras horizontales en lugar de lista vertical
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .tags li {
+    margin: 0;
+    padding: 0;
+  }
+
+  .tags a.internal {
+    font-size: 0.76rem;
+    padding: 0.15rem 0.45rem;
+    background: var(--lightgray);
+    border: 1px solid var(--gray);
+    color: var(--darkgray);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .tags a.internal:hover {
+    border-color: var(--secondary);
+    color: var(--secondary);
+  }
+}
+
+@media all and (max-width: 720px) {
+  .page-listing .section {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+
+    .tags {
+      justify-content: flex-start;
+    }
   }
 }
 
@@ -122,7 +178,7 @@ a.internal.tag-link,
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 195px;
+  width: 205px;
   height: 42px;
   padding: 0 1.15rem;
   border-radius: var(--radius-md);
@@ -167,9 +223,21 @@ a.internal.tag-link,
 
 .bento-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.75rem;
   margin-bottom: 1.5rem;
+}
+
+@media all and (max-width: 1100px) {
+  .bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media all and (max-width: 560px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .bento-card {
@@ -190,13 +258,14 @@ a.internal.tag-link,
 
 .bento-card-title {
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
+  line-height: 1.3;
   color: var(--dark);
   margin-bottom: 0.35rem;
 }
 
 .bento-card-count {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--darkgray);
   margin-bottom: 0.65rem;
 }
@@ -216,7 +285,7 @@ a.internal.tag-link,
 
 .city-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
   gap: 0.65rem;
   margin-bottom: 1.5rem;
 }
@@ -251,7 +320,7 @@ a.internal.tag-link,
   border: 1px solid var(--gray);
   border-radius: var(--radius-md);
   padding: 0.35rem 0.75rem;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
 }
@@ -261,11 +330,24 @@ a.internal.tag-link,
   color: var(--secondary);
 }
 
+// 4 tarjetas en una sola fila en escritorio
 .discover-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.75rem;
   margin-bottom: 1.5rem;
+}
+
+@media all and (max-width: 1100px) {
+  .discover-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media all and (max-width: 560px) {
+  .discover-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .discover-card {
@@ -286,10 +368,12 @@ a.internal.tag-link,
 .discover-card-title {
   font-weight: 600;
   color: var(--secondary);
-  font-size: 0.96rem;
+  font-size: 0.94rem;
+  line-height: 1.3;
 }
 
 .discover-card-meta {
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   color: var(--darkgray);
+  line-height: 1.35;
 }
