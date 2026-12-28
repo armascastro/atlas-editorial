@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: "Atlas de iniciativas editoriales en Colombia"
+  pageTitle: "Atlas editorial Colombia"
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -199,8 +199,9 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        Registrar proyecto: https://forms.gle/1WhD71CgTba1sN5bA
+        Actores del ecosistema: /actores-del-ecosistema/
+        Iniciativas editoriales: /iniciativas-editoriales/
     layout:
       position: footer
       priority: 50
