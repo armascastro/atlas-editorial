@@ -1,12 +1,295 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// ============================================================================
+// 1. Tokens de color pastel y radios editoriales
+// ============================================================================
+:root {
+  --pastel-pink: #E89EB8;
+  --pastel-peach: #E69F83;
+  --pastel-lavender: #B89EC9;
+  --pastel-mustard: #E5C57B;
+  --pastel-blue: #8BB2E6;
+  --pastel-sage: #9FC299;
 
-// Ocultar fechas en listados de carpetas y tags (PageList / FolderPage / TagPage)
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+}
+
+// ============================================================================
+// 2. Estética global: radios nítidos y layout fluido de 3 columnas
+// ============================================================================
+.page {
+  max-width: 1560px;
+}
+
+.search > .search-button,
+.search > .search-container > .search-space,
+.graph > .graph-outer,
+.backlinks > ul,
+.toc,
+.explorer,
+button,
+input,
+table,
+pre,
+blockquote,
+.callout {
+  border-radius: var(--radius-md);
+}
+
+a.internal.tag-link,
+.tags a.internal {
+  border-radius: var(--radius-sm);
+}
+
+// Barra superior limpia y fija en escritorio
+@media all and (min-width: 800px) {
+  .page > #quartz-body > .sidebar.left {
+    position: sticky;
+    top: 0;
+    align-self: start;
+    padding-top: 1.5rem;
+  }
+}
+
+// ============================================================================
+// 3. Listados de directorio (PageList / FolderPage / TagPage)
+// ============================================================================
 .page-listing .section {
   grid-template-columns: 1fr auto;
+  padding: 0.65rem 0.25rem;
+  border-bottom: 1px solid var(--gray);
+  align-items: baseline;
+  gap: 0.75rem;
 
   .meta {
     display: none;
   }
+
+  .desc h3,
+  .desc a {
+    color: var(--secondary);
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .desc a:hover {
+    color: var(--tertiary);
+  }
+}
+
+// ============================================================================
+// 4. Portada modular tipo Bento Grid (content/index.md)
+// ============================================================================
+.atlas-hero {
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.atlas-hero-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pastel-mustard);
+  margin-bottom: 0.5rem;
+}
+
+.atlas-hero-title {
+  margin: 0 0 0.6rem 0;
+  font-size: 1.65rem;
+  line-height: 1.25;
+  color: var(--dark);
+}
+
+.atlas-hero-desc {
+  margin: 0 0 1.25rem 0;
+  color: var(--darkgray);
+  max-width: 65ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 195px;
+  height: 42px;
+  padding: 0 1.15rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none !important;
+  box-sizing: border-box;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.hero-btn--primary {
+  background: var(--pastel-pink);
+  color: #1A181B !important;
+  border: 1px solid var(--pastel-pink);
+}
+
+.hero-btn--primary:hover {
+  opacity: 0.9;
+}
+
+.hero-btn--secondary {
+  background: var(--light);
+  color: var(--dark) !important;
+  border: 1px solid var(--gray);
+}
+
+.hero-btn--secondary:hover {
+  border-color: var(--secondary);
+}
+
+.atlas-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1.75rem 0 0.75rem 0;
+}
+
+.atlas-section-head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.bento-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1rem 0.75rem;
+  text-decoration: none !important;
+  transition: border-color 0.15s ease;
+}
+
+.bento-card:hover {
+  border-color: var(--secondary);
+}
+
+.bento-card-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--dark);
+  margin-bottom: 0.35rem;
+}
+
+.bento-card-count {
+  font-size: 0.82rem;
+  color: var(--darkgray);
+  margin-bottom: 0.65rem;
+}
+
+.bento-bar-track {
+  width: 100%;
+  height: 3px;
+  background: var(--gray);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.bento-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-sm);
+}
+
+.city-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.city-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.85rem;
+  text-decoration: none !important;
+  color: var(--dark) !important;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.city-card:hover {
+  border-color: var(--secondary);
+}
+
+.city-card span {
+  font-weight: 400;
+  font-size: 0.82rem;
+  color: var(--darkgray);
+}
+
+.discover-btn {
+  background: var(--lightgray);
+  color: var(--dark);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius-md);
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.discover-btn:hover {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+
+.discover-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.discover-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1rem;
+  text-decoration: none !important;
+}
+
+.discover-card:hover {
+  border-color: var(--secondary);
+}
+
+.discover-card-title {
+  font-weight: 600;
+  color: var(--secondary);
+  font-size: 0.96rem;
+}
+
+.discover-card-meta {
+  font-size: 0.82rem;
+  color: var(--darkgray);
 }

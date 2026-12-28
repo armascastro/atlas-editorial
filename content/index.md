@@ -2,46 +2,163 @@
 title: "Mapa Editoriales Independientes Colombia"
 ---
 
-El **Mapa Editoriales Independientes Colombia** es un directorio de consulta pública y una red de relaciones del ecosistema editorial independiente en Colombia. Está pensado para que lectores, librerías, ferias, talleres e investigadores puedan descubrir proyectos editoriales y entender cómo circulan los libros, fanzines y publicaciones independientes en el país.
+<div class="atlas-hero">
+  <div class="atlas-hero-eyebrow">DIRECTORIO COLABORATIVO · COLOMBIA</div>
+  <h1 class="atlas-hero-title">267 registros del ecosistema editorial independiente</h1>
+  <p class="atlas-hero-desc">
+    Red de consulta pública con <strong>224 iniciativas editoriales</strong> y <strong>43 actores del ecosistema</strong> (ferias, librerías, distribuidoras, talleres gráficos y espacios culturales) en Colombia.
+  </p>
+  <div class="hero-actions">
+    <a class="hero-btn hero-btn--primary" href="https://forms.gle/1WhD71CgTba1sN5bA" target="_blank" rel="noopener noreferrer">Registrar proyecto</a>
+    <a class="hero-btn hero-btn--secondary" href="/iniciativas-editoriales/">Explorar directorio</a>
+  </div>
+</div>
 
-Cada ficha reúne información básica sobre la iniciativa o actor del ecosistema y sus vínculos con espacios de circulación, impresión, distribución y alianzas.
+<div class="atlas-section-head">
+  <h2>Categorías principales</h2>
+</div>
 
-## Resumen del directorio
+<div class="bento-grid">
+  <a class="bento-card" href="/tags/categoria/colectivo-fanzinero-grafica-y-autoedicion">
+    <div>
+      <div class="bento-card-title">Colectivo fanzinero, gráfica y autoedición</div>
+      <div class="bento-card-count">88 registros</div>
+    </div>
+    <div class="bento-bar-track"><div class="bento-bar-fill" style="width: 33%; background: var(--pastel-lavender);"></div></div>
+  </a>
+  <a class="bento-card" href="/tags/categoria/microeditorial-sello-de-nicho">
+    <div>
+      <div class="bento-card-title">Microeditorial / Sello de nicho</div>
+      <div class="bento-card-count">86 registros</div>
+    </div>
+    <div class="bento-bar-track"><div class="bento-bar-fill" style="width: 32%; background: var(--pastel-peach);"></div></div>
+  </a>
+  <a class="bento-card" href="/tags/categoria/autopublicacion-proyecto-de-autorx">
+    <div>
+      <div class="bento-card-title">Autopublicación / Proyecto de autorx</div>
+      <div class="bento-card-count">19 registros</div>
+    </div>
+    <div class="bento-bar-track"><div class="bento-bar-fill" style="width: 7%; background: var(--pastel-peach);"></div></div>
+  </a>
+  <a class="bento-card" href="/tags/categoria/taller-estudio-grafico">
+    <div>
+      <div class="bento-card-title">Taller / Estudio gráfico</div>
+      <div class="bento-card-count">19 registros</div>
+    </div>
+    <div class="bento-bar-track"><div class="bento-bar-fill" style="width: 7%; background: var(--pastel-sage);"></div></div>
+  </a>
+  <a class="bento-card" href="/tags/categoria/editorial-independiente-consolidada">
+    <div>
+      <div class="bento-card-title">Editorial independiente consolidada</div>
+      <div class="bento-card-count">13 registros</div>
+    </div>
+    <div class="bento-bar-track"><div class="bento-bar-fill" style="width: 5%; background: var(--pastel-pink);"></div></div>
+  </a>
+  <a class="bento-card" href="/tags/categoria/editorial-artesanal-cartonera-o-comunitaria">
+    <div>
+      <div class="bento-card-title">Editorial artesanal, cartonera o comunitaria</div>
+      <div class="bento-card-count">9 registros</div>
+    </div>
+    <div class="bento-bar-track"><div class="bento-bar-fill" style="width: 3.4%; background: var(--pastel-pink);"></div></div>
+  </a>
+  <a class="bento-card" href="/tags/categoria/feria">
+    <div>
+      <div class="bento-card-title">Feria</div>
+      <div class="bento-card-count">9 registros</div>
+    </div>
+    <div class="bento-bar-track"><div class="bento-bar-fill" style="width: 3.4%; background: var(--pastel-mustard);"></div></div>
+  </a>
+  <a class="bento-card" href="/tags/categoria/libreria">
+    <div>
+      <div class="bento-card-title">Librería</div>
+      <div class="bento-card-count">3 registros</div>
+    </div>
+    <div class="bento-bar-track"><div class="bento-bar-fill" style="width: 1.5%; background: var(--pastel-blue);"></div></div>
+  </a>
+</div>
 
-Actualmente el mapa reúne **267 registros** verificados:
+<div class="atlas-section-head">
+  <h2>Ciudades principales</h2>
+</div>
 
-- **[Iniciativas editoriales](iniciativas-editoriales/):** 224 proyectos (editoriales independientes, microeditoriales, colectivos fanzineros, proyectos de autopublicación y publicaciones periódicas).
-- **[Actores del ecosistema](actores-del-ecosistema/):** 43 nodos de soporte y circulación (talleres gráficos, ferias, librerías, distribuidoras, espacios culturales y archivos).
+<div class="city-grid">
+  <a class="city-card" href="/tags/ciudad/bogota">Bogotá <span>174</span></a>
+  <a class="city-card" href="/tags/ciudad/cali">Cali <span>18</span></a>
+  <a class="city-card" href="/tags/ciudad/medellin">Medellín <span>7</span></a>
+  <a class="city-card" href="/tags/ciudad/manizales">Manizales <span>2</span></a>
+  <a class="city-card" href="/tags/ciudad/soacha">Soacha <span>2</span></a>
+</div>
 
-## Accesos rápidos para explorar
+<div class="atlas-section-head">
+  <h2>Descubrir en el Atlas</h2>
+  <button id="atlas-discover-refresh" class="discover-btn" type="button">↻ Descubrir otros</button>
+</div>
 
-### Por rol en el ecosistema
-- [Iniciativas editoriales](tags/rol/iniciativa-editorial) (224)
-- [Actores del ecosistema](tags/rol/actor-del-ecosistema) (43)
+<div id="atlas-discover-grid" class="discover-grid"></div>
 
-### Principales categorías
-- [Colectivo fanzinero, gráfica y autoedición](tags/categoria/colectivo-fanzinero-grafica-y-autoedicion) (88)
-- [Microeditorial / Sello de nicho](tags/categoria/microeditorial-sello-de-nicho) (86)
-- [Autopublicación / Proyecto de autorx](tags/categoria/autopublicacion-proyecto-de-autorx) (19)
-- [Taller / Estudio gráfico](tags/categoria/taller-estudio-grafico) (19)
-- [Editorial independiente consolidada](tags/categoria/editorial-independiente-consolidada) (13)
-- [Editorial artesanal, cartonera o comunitaria](tags/categoria/editorial-artesanal-cartonera-o-comunitaria) (9)
-- [Feria](tags/categoria/feria) (9)
+<script>
+  (function () {
+    let cachedEntries = null;
 
-### Principales ciudades
-- [Bogotá](tags/ciudad/bogota) (174)
-- [Cali](tags/ciudad/cali) (18)
-- [Medellín](tags/ciudad/medellin) (7)
-- [Manizales](tags/ciudad/manizales) (2)
-- [Soacha](tags/ciudad/soacha) (2)
+    async function loadEntries() {
+      if (cachedEntries) return cachedEntries;
+      try {
+        const res = await fetch("/static/contentIndex.json");
+        if (!res.ok) return [];
+        const data = await res.json();
+        cachedEntries = Object.entries(data)
+          .filter(([slug]) =>
+            (slug.startsWith("iniciativas-editoriales/") || slug.startsWith("actores-del-ecosistema/")) &&
+            !slug.endsWith("/index") &&
+            slug !== "index"
+          )
+          .map(([slug, item]) => ({
+            slug,
+            title: item.title || slug.split("/").pop(),
+            tags: Array.isArray(item.tags) ? item.tags : [],
+          }));
+        return cachedEntries;
+      } catch {
+        return [];
+      }
+    }
 
-## Cómo navegar el grafo
+    function formatTag(tags, prefix) {
+      const found = tags.find((t) => t.startsWith(prefix));
+      if (!found) return "";
+      return found.replace(prefix, "").replace(/-/g, " ");
+    }
 
-Cada ficha enlaza hacia ferias, talleres de impresión, librerías, distribuidoras y proyectos aliados mediante enlaces internos (`[[Wikilinks]]`). Para explorar estas relaciones:
+    async function renderRandom() {
+      const grid = document.getElementById("atlas-discover-grid");
+      if (!grid) return;
+      const entries = await loadEntries();
+      if (!entries.length) return;
 
-- Usa el buscador rápido (`Ctrl+K` o `⌘+K`) para encontrar cualquier proyecto, ciudad o actor por nombre.
-- Abre el **Graph View** para visualizar la red de conexiones y descubrir qué iniciativas coinciden en un mismo espacio o feria.
-- En la ficha de cada feria, librería o taller, la sección de **Backlinks** agrupa automáticamente todas las iniciativas que enlazan hacia ella.
+      const shuffled = [...entries].sort(() => Math.random() - 0.5).slice(0, 4);
+      grid.innerHTML = shuffled
+        .map((entry) => {
+          const cat = formatTag(entry.tags, "categoria/");
+          const city = formatTag(entry.tags, "ciudad/");
+          const meta = [cat, city].filter(Boolean).join(" · ");
+          return `<a class="discover-card" href="/${entry.slug}">
+            <div class="discover-card-title">${entry.title}</div>
+            <div class="discover-card-meta">${meta || "Ficha del Atlas"}</div>
+          </a>`;
+        })
+        .join("");
+    }
+
+    document.addEventListener("nav", () => {
+      renderRandom();
+      const btn = document.getElementById("atlas-discover-refresh");
+      if (btn && !btn.dataset.bound) {
+        btn.dataset.bound = "1";
+        btn.addEventListener("click", renderRandom);
+      }
+    });
+  })();
+</script>
 
 ---
 
