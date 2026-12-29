@@ -906,3 +906,13 @@ a.internal.tag-link,
   color: var(--tertiary);
   text-decoration: underline;
 }
+
+// ============================================================================
+// Ocultar el Explorador nativo redundante en escritorio
+// (la navegación vive en el selector desplegable .ns-scope y el buscador)
+// ============================================================================
+@media all and (min-width: 800px) {
+  .page > #quartz-body > .sidebar.left > .explorer {
+    display: none !important;
+  }
+}
