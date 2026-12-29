@@ -141,6 +141,7 @@ export default (() => {
             return resource
           }
         })}
+        <script src={joinSegments(baseDir, "static/atlas-switcher.js")} defer></script>
       </head>
     )
   }

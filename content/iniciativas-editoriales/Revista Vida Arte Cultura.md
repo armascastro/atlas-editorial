@@ -1,5 +1,5 @@
 ---
-title: "VAC La Revista del Colectivo VAC - Vida Arte Cultura"
+title: "Revista Vida Arte Cultura"
 rol_ecosistema: "Iniciativa editorial"
 categoria: "Publicación periódica independiente"
 ciudad: "Bogotá"
