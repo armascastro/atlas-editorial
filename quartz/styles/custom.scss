@@ -697,17 +697,33 @@ a.internal.tag-link,
   position: absolute;
   top: calc(100% + 6px);
   left: 0;
-  right: 0;
+  width: max(100%, 248px); // Evita que se corten "Actores del ecosistema" o "Editoriales consolidadas"
   z-index: 40;
   background: var(--lightgray);
   border: 1px solid var(--gray);
   border-radius: var(--radius-md);
   padding: 0.35rem;
-  max-height: min(65vh, 380px);
+  box-sizing: border-box;
+  max-height: 75vh; // Muestra todas las opciones sin barra vertical en escritorio
   overflow-y: auto;
+  overflow-x: hidden; // Elimina la barra deslizadora horizontal
   scrollbar-width: thin;
   scrollbar-color: var(--gray) transparent;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+// Estilizar la barra en Chrome / Edge / Brave si en pantallas bajas se necesita scroll
+.ns-menu::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ns-menu::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ns-menu::-webkit-scrollbar-thumb {
+  background: var(--gray);
+  border-radius: 999px;
 }
 
 .ns-scope.open .ns-menu {
@@ -725,6 +741,7 @@ a.internal.tag-link,
   align-items: center;
   gap: 0.6rem;
   width: 100%;
+  box-sizing: border-box; // Evita desbordamiento horizontal por padding + width: 100%
   padding: 0.42rem 0.5rem;
   border-radius: var(--radius-sm);
   color: var(--darkgray);
@@ -753,6 +770,8 @@ a.internal.tag-link,
 }
 
 .ns-check {
+  flex: none;
+  margin-left: 0.25rem;
   opacity: 0;
   color: var(--ns-topic, var(--secondary));
   font-size: 0.85rem;
