@@ -916,3 +916,23 @@ a.internal.tag-link,
     display: none !important;
   }
 }
+
+// ============================================================================
+// Alinear la altura superior de páginas internas con el selector .ns-scope
+// (elimina el espacio extra de 6rem que Quartz mete en .page-header)
+// ============================================================================
+@media all and (min-width: 800px) {
+  .page > #quartz-body > .center > .page-header {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .page > #quartz-body .breadcrumb-container {
+    margin-top: 0.25rem !important;
+    margin-bottom: 0 !important;
+  }
+
+  .page > #quartz-body .article-title {
+    margin-top: 0.75rem !important;
+  }
+}
