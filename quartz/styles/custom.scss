@@ -767,3 +767,123 @@ a.internal.tag-link,
     display: none;
   }
 }
+
+// ============================================================================
+// Fila inferior 60/40 en la portada (Grafo + Tarjeta de participación)
+// ============================================================================
+.atlas-bottom-split {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--gray);
+  align-items: stretch;
+}
+
+@media all and (max-width: 900px) {
+  .atlas-bottom-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.atlas-graph-slot,
+.atlas-participate-card {
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.atlas-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pastel-mustard);
+  margin-bottom: 0.35rem;
+}
+
+.atlas-graph-slot h3,
+.atlas-participate-card h3 {
+  margin: 0 0 0.65rem 0;
+  font-size: 1.15rem;
+  color: var(--dark);
+}
+
+.atlas-participate-card p {
+  margin: 0 0 1.25rem 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--darkgray);
+  flex: 1;
+}
+
+.atlas-participate-card .hero-btn {
+  width: 100%;
+  max-width: 240px;
+}
+
+// Ajustes del grafo reubicado dentro de la portada
+.atlas-graph-slot .graph {
+  margin: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.atlas-graph-slot .graph > h3 {
+  display: none; // Ya tenemos el título en .atlas-graph-slot-head
+}
+
+.atlas-graph-slot .graph > .graph-outer {
+  height: 240px;
+  margin: 0;
+  border-radius: var(--radius-md);
+  background: var(--light);
+  border: 1px solid var(--gray);
+}
+
+// ============================================================================
+// Colofón en el pie de página
+// ============================================================================
+.atlas-colophon {
+  max-width: 68ch;
+  margin: 0 0 1.25rem 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--gray);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--darkgray);
+}
+
+.atlas-colophon-title {
+  margin: 0 0 0.45rem 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pastel-mustard);
+}
+
+.atlas-colophon p {
+  margin: 0 0 0.55rem 0;
+}
+
+.atlas-colophon p:last-child {
+  margin-bottom: 0;
+}
+
+.atlas-colophon a {
+  color: var(--secondary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.atlas-colophon a:hover {
+  color: var(--tertiary);
+  text-decoration: underline;
+}

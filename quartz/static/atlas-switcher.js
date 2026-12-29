@@ -109,10 +109,46 @@
     }
   });
 
-  document.addEventListener("nav", renderSwitcher);
+  function renderColophon() {
+    const footer = document.querySelector("footer");
+    if (!footer || footer.querySelector(".atlas-colophon")) return;
+    const colophon = document.createElement("div");
+    colophon.className = "atlas-colophon";
+    colophon.innerHTML = `
+      <p class="atlas-colophon-title">Colofón</p>
+      <p>
+        Desarrollado por
+        <a href="https://www.instagram.com/rogmyarmas/" target="_blank" rel="noopener noreferrer">Rogmy Armas</a>
+        con asesoría, inspiración y apoyo moral de
+        <a href="https://kellogg.nd.edu/eduardo-febres" target="_blank" rel="noopener noreferrer">Eduardo Febres</a>,
+        adaptando libremente la metodología desarrollada para
+        <a href="https://morel.la" target="_blank" rel="noopener noreferrer">morel.la</a>.
+      </p>
+      <p>
+        ¿Quieres construir un directorio, archivo o mapa interactivo como este? En
+        <a href="https://refractaservicio.github.io/" target="_blank" rel="noopener noreferrer">refracta</a>
+        diseñamos y desarrollamos proyectos de humanidades digitales a medida.
+      </p>
+    `;
+    const ul = footer.querySelector("ul");
+    if (ul) {
+      footer.insertBefore(colophon, ul);
+    } else {
+      footer.prepend(colophon);
+    }
+  }
+
+  document.addEventListener("nav", () => {
+    renderSwitcher();
+    renderColophon();
+  });
   if (document.readyState !== "loading") {
     renderSwitcher();
+    renderColophon();
   } else {
-    document.addEventListener("DOMContentLoaded", renderSwitcher);
+    document.addEventListener("DOMContentLoaded", () => {
+      renderSwitcher();
+      renderColophon();
+    });
   }
 })();

@@ -156,10 +156,33 @@ title: "Mapa Editoriales Independientes Colombia"
         btn.dataset.bound = "1";
         btn.addEventListener("click", renderRandom);
       }
+      if (document.body.dataset.slug === "index") {
+        const graphSlot = document.getElementById("atlas-home-graph");
+        const sidebarGraph = document.querySelector(".sidebar.right .graph");
+        if (graphSlot && sidebarGraph && !graphSlot.contains(sidebarGraph)) {
+          graphSlot.appendChild(sidebarGraph);
+        }
+      }
     });
   })();
 </script>
 
----
+<section class="atlas-bottom-split">
+  <div class="atlas-graph-slot" id="atlas-home-graph">
+    <div class="atlas-graph-slot-head">
+      <span class="atlas-eyebrow">Red de conexiones</span>
+      <h3>Grafo del ecosistema</h3>
+    </div>
+  </div>
 
-*¿Tu proyecto hace parte del ecosistema editorial independiente en Colombia? [Actualiza o agrega un proyecto](https://forms.gle/1WhD71CgTba1sN5bA)*
+  <div class="atlas-participate-card">
+    <span class="atlas-eyebrow">Participa</span>
+    <h3>¿Tu proyecto hace parte del ecosistema?</h3>
+    <p>
+      Puedes sugerir una nueva editorial, taller, feria o librería, o actualizar los datos de una ficha existente en el directorio.
+    </p>
+    <a class="hero-btn hero-btn--primary" href="https://forms.gle/1WhD71CgTba1sN5bA" target="_blank" rel="noopener noreferrer">
+      Registrar o actualizar
+    </a>
+  </div>
+</section>
