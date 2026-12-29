@@ -33,7 +33,7 @@ body {
 }
 
 // ============================================================================
-// 2. Estética global: radios nítidos y layout fluido de 3 columnas
+// 2. Estetica global: radios nitidos y layout fluido de 3 columnas
 // ============================================================================
 .page {
   max-width: 1560px;
@@ -412,13 +412,14 @@ a.internal.tag-link,
   .page > #quartz-body > .sidebar.left > .flex-component {
     position: fixed;
     top: 0;
-    height: 56px;
+    height: var(--site-header-height) !important;
     z-index: 100;
     display: flex;
     align-items: center;
     background: var(--light);
     border-bottom: 1px solid var(--gray);
     box-sizing: border-box;
+    margin: 0 !important;
   }
 
   .page > #quartz-body > .sidebar.left > .page-title {
