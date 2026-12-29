@@ -25,7 +25,7 @@ tags:
   - "depto/bogota-d-c"
 ---
 
-Taller y espacio gráfico independiente con sede en Bogotá (calle 61A #17-26).
+Taller y espacio gráfico independiente con sede en Bogotá (calle 61A \#17-26).
 
 - **Instagram:** [@laperlagrafica](https://instagram.com/laperlagrafica)
 

@@ -25,7 +25,7 @@ tags:
   - "depto/bogota-d-c"
 ---
 
-Centro cultural independiente en Bogotá (Cra. 17 #36-32) que alberga el espacio de autopublicación y editoriales independientes Papel Caliente.
+Centro cultural independiente en Bogotá (Cra. 17 \#36-32) que alberga el espacio de autopublicación y editoriales independientes Papel Caliente.
 
 - **Instagram:** [@casafuego___](https://instagram.com/casafuego___)
 

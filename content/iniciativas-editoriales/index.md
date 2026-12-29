@@ -2,7 +2,7 @@
 title: "Iniciativas editoriales"
 ---
 
-Esta sección reúne las iniciativas editoriales independientes mapeadas en Colombia: editoriales consolidadas, microeditoriales, sellos artesanales y cartoneros, colectivos fanzineros, proyectos de autopublicación, editoriales híbridas y publicaciones periódicas[cite: 21].
+Esta sección reúne las iniciativas editoriales independientes mapeadas en Colombia: editoriales consolidadas, microeditoriales, sellos artesanales y cartoneros, colectivos fanzineros, proyectos de autopublicación, editoriales híbridas y publicaciones periódicas.
 
 <div class="subindex-cats">
   <a class="subindex-cat-card" href="/tags/categoria/colectivo-fanzinero-grafica-y-autoedicion">Colectivo fanzinero y autoedición <span>88</span></a>

@@ -2,7 +2,7 @@
 title: "Actores del ecosistema"
 ---
 
-Esta sección reúne los nodos de soporte, producción y circulación que hacen posible el ecosistema editorial independiente en Colombia: talleres y estudios gráficos, ferias, espacios culturales, distribuidoras, librerías, gremios e iniciativas de archivo e investigación[cite: 20].
+Esta sección reúne los nodos de soporte, producción y circulación que hacen posible el ecosistema editorial independiente en Colombia: talleres y estudios gráficos, ferias, espacios culturales, distribuidoras, librerías, gremios e iniciativas de archivo e investigación.
 
 <div class="subindex-cats">
   <a class="subindex-cat-card" href="/tags/categoria/taller-estudio-grafico">Taller / Estudio gráfico <span>19</span></a>

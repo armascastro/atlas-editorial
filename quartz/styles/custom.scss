@@ -14,6 +14,22 @@
   --radius-sm: 3px;
   --radius-md: 4px;
   --radius-lg: 6px;
+
+  --site-header-height: 3.25rem;
+  --dot-grid-spacing: 22px;
+  --dot-grid-radius: 1px;
+  --dot-grid-color: color-mix(in srgb, var(--dark) 6%, transparent);
+}
+
+body {
+  background-image: radial-gradient(var(--dot-grid-color) var(--dot-grid-radius), transparent 0);
+  background-size: var(--dot-grid-spacing) var(--dot-grid-spacing);
+}
+
+@media print {
+  body {
+    background-image: none;
+  }
 }
 
 // ============================================================================
@@ -489,4 +505,90 @@ a.internal.tag-link,
   font-size: 0.78rem;
   font-weight: 400;
   color: var(--darkgray);
+}
+
+// ============================================================================
+// 5. Barra superior, explorador, portada ancha y ajustes finales
+// ============================================================================
+@media all and (min-width: 800px) {
+  body {
+    padding-top: calc(var(--site-header-height) + 1.5rem) !important;
+  }
+
+  .page > #quartz-body > .sidebar.left > .page-title,
+  .toolbar,
+  .flex-component {
+    height: var(--site-header-height);
+  }
+
+  .page > #quartz-body > .page-header {
+    margin-top: 0 !important;
+  }
+
+  .explorer {
+    background: transparent;
+    border: none;
+    padding: 0;
+    position: sticky;
+    top: calc(var(--site-header-height) + 1.5rem);
+    max-height: calc(100vh - var(--site-header-height) - 3rem);
+    overflow-y: auto;
+  }
+
+  .explorer .explorer-content .folder-outer > ul {
+    border-left: 1px solid var(--gray);
+  }
+
+  .explorer .explorer-content ul li a,
+  .explorer .explorer-content .folder-container {
+    padding: 0.22rem 0.4rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.88rem;
+  }
+
+  .explorer .explorer-content ul li a:hover,
+  .explorer .explorer-content .nav-file-title.active {
+    background: var(--highlight);
+  }
+}
+
+@media all and (min-width: 1201px) {
+  body[data-slug="index"] .page > #quartz-body {
+    grid-template:
+      "grid-sidebar-left grid-center" minmax(min-content, 1fr)
+      "grid-sidebar-left grid-footer" / 280px auto;
+    padding-inline-end: 2rem;
+  }
+
+  body[data-slug="index"] .page > #quartz-body > .sidebar.right {
+    display: none;
+  }
+}
+
+.bento-card,
+.city-card,
+.discover-card,
+.subindex-cat-card {
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.bento-card:hover,
+.city-card:hover,
+.discover-card:hover,
+.subindex-cat-card:hover {
+  transform: translateY(-2px);
+  background-color: color-mix(in srgb, var(--secondary) 6%, var(--lightgray));
+}
+
+.page-listing .section .tags a.internal[href*="tags/depto/"] {
+  display: none;
+}
+
+@media all and (max-width: 600px) {
+  footer ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
 }
