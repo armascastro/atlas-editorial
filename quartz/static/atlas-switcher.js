@@ -11,6 +11,8 @@
     { label: "Editoriales consolidadas", href: "/tags/categoria/editorial-independiente-consolidada", color: "var(--pastel-pink)", icon: "tag", match: (p) => p.includes("/tags/categoria/editorial-independiente-consolidada") },
     { label: "Ferias", href: "/tags/categoria/feria", color: "var(--pastel-mustard)", icon: "tag", match: (p) => p.includes("/tags/categoria/feria") },
     { label: "Librerías", href: "/tags/categoria/libreria", color: "var(--pastel-blue)", icon: "tag", match: (p) => p.includes("/tags/categoria/libreria") },
+    { sep: true },
+    { label: "Metodología", href: "/metodologia/", color: "var(--pastel-sage)", icon: "book", match: (p) => p.startsWith("/metodologia") },
   ];
 
   const ICONS = {

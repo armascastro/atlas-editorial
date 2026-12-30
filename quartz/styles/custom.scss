@@ -936,3 +936,65 @@ a.internal.tag-link,
     margin-top: 0.75rem !important;
   }
 }
+
+// ============================================================================
+// Sección Metodología y documentación (diseño editorial limpio y distintivo)
+// ============================================================================
+
+// Ancho de lectura cómodo (más estrecho que el bento grid del directorio)
+body[data-slug^="metodologia"] article {
+  max-width: 72ch;
+  line-height: 1.72;
+}
+
+// Separación y jerarquía clara para subtítulos y tablas de documentación
+body[data-slug^="metodologia"] article h2 {
+  margin-top: 2.25rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--gray);
+}
+
+body[data-slug^="metodologia"] article table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  margin: 1.25rem 0;
+}
+
+body[data-slug^="metodologia"] article blockquote {
+  border-left: 3px solid var(--pastel-sage);
+  background: color-mix(in srgb, var(--pastel-sage) 8%, var(--lightgray));
+  padding: 0.85rem 1.1rem;
+  border-radius: var(--radius-md);
+}
+
+// Diseño distintivo para los index.md de la documentación
+body[data-slug="metodologia/index"] article,
+body[data-slug^="metodologia/"][data-slug$="/index"] article {
+  border-top: 3px solid var(--pastel-sage);
+  padding-top: 1.25rem;
+}
+
+body[data-slug="metodologia/index"] article ul,
+body[data-slug^="metodologia/"][data-slug$="/index"] article ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 1.5rem 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+body[data-slug="metodologia/index"] article ul > li,
+body[data-slug^="metodologia/"][data-slug$="/index"] article ul > li {
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+body[data-slug="metodologia/index"] article ul > li:hover,
+body[data-slug^="metodologia/"][data-slug$="/index"] article ul > li:hover {
+  border-color: var(--pastel-sage);
+  background: color-mix(in srgb, var(--pastel-sage) 6%, var(--lightgray));
+}
