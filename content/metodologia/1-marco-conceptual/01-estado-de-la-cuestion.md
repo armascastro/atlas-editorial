@@ -1,5 +1,5 @@
 ---
-title: Estado de la cuestión: cuatro enfoques y cinco zonas grises
+title: "Estado de la cuestión: cuatro enfoques y cinco zonas grises"
 ---
 
 La literatura especializada en sociología de la cultura, historia del libro y economía editorial aborda la clasificación de la edición independiente mediante cuatro grandes tradiciones metodológicas. Cada enfoque prioriza una dimensión distinta del fenómeno y, en consecuencia, ilumina aspectos diferentes del campo editorial al tiempo que deja puntos ciegos.
