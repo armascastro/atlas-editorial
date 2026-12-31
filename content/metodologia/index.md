@@ -18,21 +18,18 @@ Sustento teórico, revisión de literatura comparada y criterios explícitos de 
 ### 2. Obtención y construcción de los datos
 Cómo nace, crece y se audita la base de datos mediante una estrategia mixta e iterativa.
 
-- [[obtencion-de-datos/index|Obtención de datos: trabajo de campo, ferias en retrospectiva, web y formulario]]
 - [[01-protocolo-de-limpieza|Protocolo de limpieza, verificación y auditoría de datos]]
 - [[02-formulario-y-actualizacion|Formulario público y actualización continua]]
 
 ### 3. Taxonomía y variables
 Sistema clasificatorio en dos niveles, matriz facetada para la web y convención de etiquetas.
 
-- [[taxonomia-y-variables/index|Taxonomía y clasificación del ecosistema (Rol y Categoría)]]
 - [[01-matriz-de-variables|Matriz de variables y facetas web (Bloques 1, 2 y 3)]]
 - [[02-diccionario-tags|Diccionario de etiquetas jerárquicas en Quartz]]
 
 ### 4. Arquitectura técnica
 Cómo está construido el sitio, cómo funciona el grafo de relaciones y el registro de decisiones de diseño.
 
-- [[arquitectura-tecnica/index|Arquitectura técnica y publicación (Obsidian + Quartz v5 + GitHub Pages)]]
 - [[01-conexiones-y-grafo|Conexiones, grafo interactivo y enlaces entrantes]]
 - [[02-diseno-y-bitacora|Diseño visual y bitácora técnica]]
 
