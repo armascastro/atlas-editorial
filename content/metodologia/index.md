@@ -11,7 +11,6 @@ Esta sección reúne la documentación completa del proyecto: sus fundamentos co
 ### 1. Marco conceptual
 Sustento teórico, revisión de literatura comparada y criterios explícitos de inclusión y exclusión para Colombia.
 
-- [[marco-conceptual/index|El problema definitorio y la necesidad de una taxonomía situada]]
 - [[01-estado-de-la-cuestion|Estado de la cuestión: cuatro enfoques y cinco zonas grises]]
 - [[02-criterios-de-delimitacion|Criterios de delimitación del perímetro en Colombia]]
 - [[03-bibliografia|Bibliografía de referencia]]
