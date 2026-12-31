@@ -9,7 +9,7 @@ lineas_tematicas: []
 formatos_materialidad: []
 puntos_acceso: []
 roles_adicionales: []
-sitio_web: "[link removed]"
+sitio_web:
 instagram: "@bilis.negra.editorial"
 contacto:
 anio_inicio:
@@ -27,7 +27,6 @@ tags:
 
 Proyecto editorial bogotano nacido en 2019 a partir del interés entre la relación imagen-palabra.
 
-- **Sitio web:** [link removed]
 - **Instagram:** [@bilis.negra.editorial](https://instagram.com/bilis.negra.editorial)
 
 ## Conexiones en el ecosistema

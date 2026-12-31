@@ -9,7 +9,7 @@ lineas_tematicas: []
 formatos_materialidad: []
 puntos_acceso: []
 roles_adicionales: []
-sitio_web: "[link removed]"
+sitio_web:
 instagram: "@fuegofatuoeditorial"
 contacto:
 anio_inicio:
@@ -27,7 +27,6 @@ tags:
 
 Editorial independiente bogotana participante en Papel Caliente y La Vuelta.
 
-- **Sitio web:** [link removed]
 - **Instagram:** [@fuegofatuoeditorial](https://instagram.com/fuegofatuoeditorial)
 
 ## Conexiones en el ecosistema

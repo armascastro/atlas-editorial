@@ -9,7 +9,7 @@ lineas_tematicas: []
 formatos_materialidad: []
 puntos_acceso: []
 roles_adicionales: []
-sitio_web: "[link removed]"
+sitio_web:
 instagram: "@lajaulapublicaciones"
 contacto:
 anio_inicio:
@@ -27,7 +27,6 @@ tags:
 
 Editorial bogotana de poesía, narrativa, libro-objeto y gráfica enfocada en relaciones entre imagen y texto, archivos olvidados y voces disidentes.
 
-- **Sitio web:** [link removed]
 - **Instagram:** [@lajaulapublicaciones](https://instagram.com/lajaulapublicaciones)
 
 ## Conexiones en el ecosistema
