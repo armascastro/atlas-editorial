@@ -164,24 +164,33 @@ a.internal.tag-link,
 }
 
 .atlas-hero {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   background: transparent;
   border: none;
-  padding: 1.25rem 0 1.5rem;
+  padding: 2rem 0 1.25rem;
   margin-bottom: 1.5rem;
 }
 
 .atlas-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
-  gap: 2rem;
-  align-items: center;
+  display: block;
+  position: static;
 }
 
-@media all and (max-width: 900px) {
-  .atlas-hero-grid {
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-  }
+.atlas-hero-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+  pointer-events: none;
+}
+
+.atlas-hero-copy a,
+.atlas-hero-copy button,
+.atlas-hero-copy .hero-btn {
+  pointer-events: auto;
 }
 
 .atlas-hero-eyebrow {
@@ -203,6 +212,7 @@ a.internal.tag-link,
   font-size: clamp(2.15rem, 3.6vw, 3.05rem);
   margin: 0 0 0.9rem 0;
   color: var(--dark);
+  text-shadow: 0 0 18px var(--light);
 }
 
 .atlas-hero-title .hero-muted {
@@ -218,6 +228,7 @@ a.internal.tag-link,
   color: var(--darkgray);
   max-width: 58ch;
   line-height: 1.6;
+  text-shadow: 0 0 18px var(--light);
 }
 
 .atlas-hero-desc a {
@@ -239,15 +250,28 @@ a.internal.tag-link,
 }
 
 .atlas-hero-graph {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: 360px;
+  height: 100%;
+  z-index: 1;
   background: transparent;
-  position: relative;
 }
 
 @media all and (max-width: 900px) {
+  .atlas-hero {
+    min-height: auto;
+    padding: 1.25rem 0 1rem;
+  }
+  .atlas-hero-copy {
+    max-width: 100%;
+    pointer-events: auto;
+  }
   .atlas-hero-graph {
-    height: 290px;
+    position: relative;
+    inset: auto;
+    height: 300px;
+    margin-top: 1.25rem;
   }
 }
 
@@ -261,11 +285,18 @@ a.internal.tag-link,
 }
 
 .atlas-hero-hint {
-  margin-top: 1rem;
+  position: relative;
+  z-index: 2;
+  margin-top: 2.25rem;
+  pointer-events: none;
   font-family: var(--codeFont);
   font-size: 0.75rem;
   color: var(--darkgray);
   text-align: center;
+}
+
+.atlas-hero-hint a {
+  pointer-events: auto;
 }
 
 .atlas-hero-hint kbd {
