@@ -141,6 +141,10 @@ export default (() => {
             return resource
           }
         })}
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+        />
         <script src={joinSegments(baseDir, "static/atlas-switcher.js")} defer></script>
         <script src={joinSegments(baseDir, "static/atlas-hero-graph.js")} defer></script>
       </head>
