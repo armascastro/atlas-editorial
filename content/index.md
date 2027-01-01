@@ -3,14 +3,26 @@ title: "Mapa Editoriales Independientes Colombia"
 ---
 
 <div class="atlas-hero">
-  <div class="atlas-hero-eyebrow">DIRECTORIO COLABORATIVO · COLOMBIA</div>
-  <h1 class="atlas-hero-title">267 registros del ecosistema editorial independiente</h1>
-  <p class="atlas-hero-desc">
-    Red de consulta pública con <strong>224 iniciativas editoriales</strong> y <strong>43 actores del ecosistema</strong> (ferias, librerías, distribuidoras, talleres gráficos y espacios culturales) en Colombia.
-  </p>
-  <div class="hero-actions">
-    <a class="hero-btn hero-btn--primary" href="https://forms.gle/1WhD71CgTba1sN5bA" target="_blank" rel="noopener noreferrer">Registrar proyecto</a>
-    <a class="hero-btn hero-btn--secondary" href="/iniciativas-editoriales/">Explorar directorio</a>
+  <div class="atlas-hero-grid">
+    <div class="atlas-hero-copy">
+      <div class="atlas-hero-eyebrow">DIRECTORIO COLABORATIVO · COLOMBIA</div>
+      <h1 class="atlas-hero-title">
+        267 registros del<br />
+        <span class="hero-muted">ecosistema editorial</span>
+        <span class="hero-accent">independiente.</span>
+      </h1>
+      <p class="atlas-hero-desc">
+        Red de consulta pública con <a href="/iniciativas-editoriales/"><strong>224 iniciativas editoriales</strong></a> y <a href="/actores-del-ecosistema/"><strong>43 actores del ecosistema</strong></a> (ferias, librerías, distribuidoras, talleres gráficos y espacios culturales) en Colombia.
+      </p>
+      <div class="hero-actions">
+        <a class="hero-btn hero-btn--primary" href="https://forms.gle/1WhD71CgTba1sN5bA" target="_blank" rel="noopener noreferrer">Registrar proyecto</a>
+        <a class="hero-btn hero-btn--secondary" href="/iniciativas-editoriales/">Explorar directorio</a>
+      </div>
+    </div>
+    <div class="atlas-hero-graph" id="atlas-hero-graph" aria-label="Grafo curado del ecosistema editorial"></div>
+  </div>
+  <div class="atlas-hero-hint">
+    clic en los nodos · pulsa <kbd>Tab</kbd> para recorrer · o <kbd>/</kbd> para buscar
   </div>
 </div>
 

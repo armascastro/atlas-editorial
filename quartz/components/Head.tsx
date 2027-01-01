@@ -142,6 +142,7 @@ export default (() => {
           }
         })}
         <script src={joinSegments(baseDir, "static/atlas-switcher.js")} defer></script>
+        <script src={joinSegments(baseDir, "static/atlas-hero-graph.js")} defer></script>
       </head>
     )
   }

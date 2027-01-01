@@ -1,4 +1,5 @@
 @use "./variables.scss" as *;
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap");
 
 // ============================================================================
 // 1. Tokens de color pastel y radios editoriales
@@ -152,36 +153,130 @@ a.internal.tag-link,
 }
 
 // ============================================================================
-// 4. Portada modular tipo Bento Grid (content/index.md)
+// 4. Portada modular tipo Bento Grid (content/index.md) + Hero 2 columnas
 // ============================================================================
+.article-title {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 400;
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+  font-size: clamp(1.85rem, 2.8vw, 2.5rem);
+}
+
 .atlas-hero {
-  background: var(--lightgray);
-  border: 1px solid var(--gray);
-  border-radius: var(--radius-lg);
-  padding: 1.75rem;
-  margin-bottom: 1.75rem;
+  background: transparent;
+  border: none;
+  padding: 1.25rem 0 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.atlas-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+@media all and (max-width: 900px) {
+  .atlas-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
 }
 
 .atlas-hero-eyebrow {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--pastel-mustard);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.65rem;
 }
 
 .atlas-hero-title {
-  margin: 0 0 0.6rem 0;
-  font-size: 1.65rem;
-  line-height: 1.25;
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 400;
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  font-size: clamp(2.15rem, 3.6vw, 3.05rem);
+  margin: 0 0 0.9rem 0;
   color: var(--dark);
 }
 
-.atlas-hero-desc {
-  margin: 0 0 1.25rem 0;
+.atlas-hero-title .hero-muted {
   color: var(--darkgray);
-  max-width: 65ch;
+}
+
+.atlas-hero-title .hero-accent {
+  color: var(--secondary);
+}
+
+.atlas-hero-desc {
+  margin: 0 0 1.35rem 0;
+  color: var(--darkgray);
+  max-width: 58ch;
+  line-height: 1.6;
+}
+
+.atlas-hero-desc a {
+  color: var(--dark);
+  text-decoration: underline;
+  text-decoration-color: var(--secondary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.atlas-hero-desc a:hover {
+  color: var(--secondary);
+}
+
+.atlas-hero .hero-btn {
+  min-width: 0;
+  width: auto;
+  padding: 0 1.25rem;
+}
+
+.atlas-hero-graph {
+  width: 100%;
+  height: 360px;
+  background: transparent;
+  position: relative;
+}
+
+@media all and (max-width: 900px) {
+  .atlas-hero-graph {
+    height: 290px;
+  }
+}
+
+.atlas-hero-graph svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+  user-select: none;
+  touch-action: none;
+}
+
+.atlas-hero-hint {
+  margin-top: 1rem;
+  font-family: var(--codeFont);
+  font-size: 0.75rem;
+  color: var(--darkgray);
+  text-align: center;
+}
+
+.atlas-hero-hint kbd {
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius-sm);
+  padding: 0.1rem 0.35rem;
+  font-family: var(--codeFont);
+  font-size: 0.7rem;
+  color: var(--dark);
 }
 
 .hero-actions {
