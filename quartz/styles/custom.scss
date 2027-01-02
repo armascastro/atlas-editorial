@@ -165,6 +165,8 @@ a.internal.tag-link,
 
 .atlas-hero {
   position: relative;
+  isolation: isolate;
+  z-index: 0;
   min-height: 440px;
   display: flex;
   flex-direction: column;
@@ -266,12 +268,25 @@ a.internal.tag-link,
   .atlas-hero-copy {
     max-width: 100%;
     pointer-events: auto;
+    z-index: auto;
   }
   .atlas-hero-graph {
     position: relative;
     inset: auto;
     height: 300px;
     margin-top: 1.25rem;
+    z-index: auto;
+  }
+  .atlas-hero-hint {
+    z-index: auto;
+  }
+}
+
+@media all and (max-width: 799px) {
+  .page > #quartz-body > .sidebar.left {
+    position: relative;
+    z-index: 100;
+    background: var(--light);
   }
 }
 
